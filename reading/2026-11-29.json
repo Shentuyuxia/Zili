@@ -1,0 +1,164 @@
+{
+ "date": "2026-11-29",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "zh",
+   "level": "HSK3",
+   "kind": "dialogue",
+   "section": "自然与生活",
+   "title": "星期天，去森林散步",
+   "title_en": "Sunday: a walk in the forest",
+   "title_de": "Sonntags in den Wald",
+   "title_pt": "Domingo: um passeio na floresta",
+   "dek": "十一月的星期天下午，天又冷又暗，Lucas却想带王明去森林散步。",
+   "paragraphs": [
+    "王明：Lucas，今天是星期天，外面又冷又黑，你还要去散步吗？",
+    "Lucas：对啊！在德国，很多人星期天下午喜欢去散步。我们去城外的森林走走吧。",
+    "王明：可是现在才下午三点，天已经有点儿暗了。十一月的莱比锡，天黑得越来越早。",
+    "Lucas：所以我们要快点儿出门。你穿上那件厚外套，再戴上帽子和手套。",
+    "王明：我还没有在这么冷的天气里散过步。",
+    "Lucas：德国人常说：“没有不好的天气，只有不合适的衣服。”",
+    "王明：森林里真安静！地上都是黄色的叶子，空气也比城里新鲜。",
+    "Lucas：我们已经走了一个小时了。你看，那边有两只小鹿！",
+    "王明：真的！我第一次看见野生的鹿……我现在一点儿也不觉得冷了。",
+    "Lucas：走完了，我们去咖啡馆喝杯热巧克力吧。",
+    "王明：好主意！下个星期天我们还来吧。"
+   ],
+   "paragraphs_en": [
+    "Wang Ming: Lucas, it's Sunday and it's cold and dark outside. Do you still want to go for a walk?",
+    "Lucas: Yes! In Germany a lot of people like to go for a walk on Sunday afternoons. Let's go for a walk in the forest outside town.",
+    "Wang Ming: But it's only three in the afternoon and it's already getting a bit dark. In Leipzig in November, it gets dark earlier and earlier.",
+    "Lucas: That's why we need to get going quickly. Put on that thick coat, and wear a hat and gloves too.",
+    "Wang Ming: I've never been for a walk in weather this cold.",
+    "Lucas: Germans often say: “There's no bad weather, only the wrong clothes.”",
+    "Wang Ming: It's so quiet in the forest! The ground is covered in yellow leaves, and the air is fresher than in town.",
+    "Lucas: We've already been walking for an hour. Look, there are two little deer over there!",
+    "Wang Ming: Really! It's the first time I've seen wild deer… I don't feel cold at all now.",
+    "Lucas: When we're done walking, let's go to a café for a hot chocolate.",
+    "Wang Ming: Good idea! Let's come again next Sunday."
+   ],
+   "paragraphs_de": [
+    "Wang Ming: Lucas, heute ist Sonntag, draußen ist es kalt und dunkel. Willst du trotzdem spazieren gehen?",
+    "Lucas: Na klar! In Deutschland gehen viele Leute am Sonntagnachmittag gern spazieren. Lass uns im Wald vor der Stadt ein bisschen laufen.",
+    "Wang Ming: Aber es ist erst drei Uhr nachmittags, und es wird schon ein bisschen dunkel. Im November wird es in Leipzig immer früher dunkel.",
+    "Lucas: Deshalb müssen wir schnell los. Zieh die dicke Jacke an, und nimm noch Mütze und Handschuhe.",
+    "Wang Ming: Ich bin noch nie bei so kaltem Wetter spazieren gegangen.",
+    "Lucas: Die Deutschen sagen oft: „Es gibt kein schlechtes Wetter, nur unpassende Kleidung.“",
+    "Wang Ming: Im Wald ist es wirklich still! Der Boden ist voller gelber Blätter, und die Luft ist frischer als in der Stadt.",
+    "Lucas: Wir laufen schon eine Stunde. Schau mal, da drüben sind zwei kleine Rehe!",
+    "Wang Ming: Wirklich! Ich sehe zum ersten Mal wilde Rehe … Jetzt ist mir überhaupt nicht mehr kalt.",
+    "Lucas: Wenn wir fertig sind, trinken wir im Café eine heiße Schokolade.",
+    "Wang Ming: Gute Idee! Nächsten Sonntag kommen wir wieder her."
+   ],
+   "paragraphs_pt": [
+    "Wang Ming: Lucas, hoje é domingo e lá fora está frio e escuro. Você ainda quer sair para caminhar?",
+    "Lucas: Quero, sim! Na Alemanha, muita gente gosta de passear no domingo à tarde. Vamos dar uma volta na floresta fora da cidade.",
+    "Wang Ming: Mas ainda são só três da tarde e já está ficando um pouco escuro. Em novembro, em Leipzig, escurece cada vez mais cedo.",
+    "Lucas: Por isso a gente precisa sair logo. Veste aquele casaco grosso e põe também gorro e luvas.",
+    "Wang Ming: Eu nunca caminhei num tempo tão frio assim.",
+    "Lucas: Os alemães costumam dizer: “Não existe tempo ruim, só roupa inadequada.”",
+    "Wang Ming: Que silêncio na floresta! O chão está cheio de folhas amarelas, e o ar é mais fresco do que na cidade.",
+    "Lucas: A gente já está caminhando há uma hora. Olha, ali tem dois veadinhos!",
+    "Wang Ming: É mesmo! É a primeira vez que vejo veados selvagens… Agora não estou sentindo frio nenhum.",
+    "Lucas: Quando a gente terminar, vamos tomar um chocolate quente num café.",
+    "Wang Ming: Boa ideia! No domingo que vem a gente volta."
+   ],
+   "glossary": [
+    {
+     "w": "暗",
+     "p": "àn",
+     "en": "dark, dim",
+     "de": "dunkel",
+     "pt": "escuro"
+    },
+    {
+     "w": "森林",
+     "p": "sēn lín",
+     "en": "forest",
+     "de": "der Wald",
+     "pt": "a floresta"
+    },
+    {
+     "w": "越来越",
+     "p": "yuè lái yuè",
+     "en": "more and more",
+     "de": "immer (mehr)",
+     "pt": "cada vez mais"
+    },
+    {
+     "w": "厚",
+     "p": "hòu",
+     "en": "thick",
+     "de": "dick",
+     "pt": "grosso"
+    },
+    {
+     "w": "外套",
+     "p": "wài tào",
+     "en": "coat, jacket",
+     "de": "die Jacke; der Mantel",
+     "pt": "o casaco"
+    },
+    {
+     "w": "戴",
+     "p": "dài",
+     "en": "to wear (hat, gloves, glasses)",
+     "de": "tragen; aufsetzen (Mütze, Brille)",
+     "pt": "usar; pôr (gorro, luvas, óculos)"
+    },
+    {
+     "w": "手套",
+     "p": "shǒu tào",
+     "en": "gloves",
+     "de": "der Handschuh",
+     "pt": "a luva"
+    },
+    {
+     "w": "合适",
+     "p": "hé shì",
+     "en": "suitable, right",
+     "de": "passend",
+     "pt": "adequado"
+    },
+    {
+     "w": "叶子",
+     "p": "yè zi",
+     "en": "leaf",
+     "de": "das Blatt",
+     "pt": "a folha"
+    },
+    {
+     "w": "新鲜",
+     "p": "xīn xiān",
+     "en": "fresh",
+     "de": "frisch",
+     "pt": "fresco"
+    },
+    {
+     "w": "鹿",
+     "p": "lù",
+     "en": "deer",
+     "de": "das Reh; der Hirsch",
+     "pt": "o veado"
+    },
+    {
+     "w": "野生",
+     "p": "yě shēng",
+     "en": "wild (animals, plants)",
+     "de": "wild (lebend)",
+     "pt": "selvagem"
+    }
+   ],
+   "grammar": "越来越 + adjective means 'more and more …': 天黑得越来越早 'it gets dark earlier and earlier'. The adjective comes right after 越来越, without 很: 越来越冷 'colder and colder'.",
+   "grammar_de": "越来越 + Adjektiv bedeutet „immer …“: 天黑得越来越早 „es wird immer früher dunkel“. Das Adjektiv steht direkt nach 越来越, ohne 很: 越来越冷 „immer kälter“.",
+   "grammar_pt": "越来越 + adjetivo significa 'cada vez mais …': 天黑得越来越早 'escurece cada vez mais cedo'. O adjetivo vem logo depois de 越来越, sem 很: 越来越冷 'cada vez mais frio'.",
+   "questions": [
+    "王明为什么觉得不应该去散步？",
+    "德国人常说的那句话是什么意思？",
+    "在森林里，他们看见了什么？"
+   ],
+   "sources": []
+  }
+ ]
+}

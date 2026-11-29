@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-28T03:38:34Z",
+ "updated": "2026-11-29T03:38:57Z",
  "days": [
+  {
+   "date": "2026-11-29",
+   "items": [
+    {
+     "i": 0,
+     "lang": "zh",
+     "title": "星期天，去森林散步",
+     "kind": "dialogue",
+     "level": "HSK3"
+    }
+   ]
+  },
   {
    "date": "2026-11-28",
    "items": [
