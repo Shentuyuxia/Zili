@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-01T03:38:52Z",
+ "updated": "2026-12-02T03:38:26Z",
  "days": [
+  {
+   "date": "2026-12-02",
+   "items": [
+    {
+     "i": 0,
+     "lang": "zh",
+     "title": "666是什么意思？",
+     "kind": "dialogue",
+     "level": "HSK1"
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "items": [

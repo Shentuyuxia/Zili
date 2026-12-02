@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-02",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "zh",
+   "level": "HSK1",
+   "kind": "dialogue",
+   "section": "网络用语",
+   "title": "666是什么意思？",
+   "title_en": "What does 666 mean?",
+   "title_de": "Was bedeutet 666?",
+   "title_pt": "O que quer dizer 666?",
+   "paragraphs": [
+    "艾米丽：小月，你看！这是我做的饺子。",
+    "小月：哇，666！",
+    "艾米丽：666？是什么意思？",
+    "小月：在网上，666就是“很好！太好了！”",
+    "艾米丽：哈哈，谢谢！伦敦现在中午十二点，我要吃饭了。",
+    "小月：北京现在晚上八点。我也想吃饺子！",
+    "艾米丽：你来伦敦，我做饺子给你吃。",
+    "小月：好啊！666！"
+   ],
+   "paragraphs_en": [
+    "Emily: Xiaoyue, look! These are dumplings I made.",
+    "Xiaoyue: Wow, 666!",
+    "Emily: 666? What does that mean?",
+    "Xiaoyue: Online, 666 just means “Great! Awesome!”",
+    "Emily: Haha, thanks! It's twelve noon in London now, I'm about to eat.",
+    "Xiaoyue: It's eight in the evening in Beijing now. I want to eat dumplings too!",
+    "Emily: When you come to London, I'll make dumplings for you.",
+    "Xiaoyue: Great! 666!"
+   ],
+   "paragraphs_de": [
+    "Emily: Xiaoyue, schau mal! Das sind Jiaozi, die ich gemacht habe.",
+    "Xiaoyue: Wow, 666!",
+    "Emily: 666? Was bedeutet das?",
+    "Xiaoyue: Im Internet heißt 666 einfach „Sehr gut! Super!“",
+    "Emily: Haha, danke! In London ist es jetzt zwölf Uhr mittags, ich esse gleich.",
+    "Xiaoyue: In Peking ist es jetzt acht Uhr abends. Ich will auch Jiaozi essen!",
+    "Emily: Wenn du nach London kommst, mache ich dir Jiaozi.",
+    "Xiaoyue: Gerne! 666!"
+   ],
+   "paragraphs_pt": [
+    "Emily: Xiaoyue, olha! Esses são os guiozas que eu fiz.",
+    "Xiaoyue: Uau, 666!",
+    "Emily: 666? O que quer dizer isso?",
+    "Xiaoyue: Na internet, 666 quer dizer “Muito bom! Que demais!”",
+    "Emily: Haha, obrigada! Em Londres agora é meio-dia, vou comer.",
+    "Xiaoyue: Em Pequim agora são oito da noite. Eu também quero comer guioza!",
+    "Emily: Quando você vier a Londres, eu faço guioza para você.",
+    "Xiaoyue: Combinado! 666!"
+   ],
+   "glossary": [
+    {
+     "w": "饺子",
+     "p": "jiǎo zi",
+     "en": "dumpling(s), jiaozi",
+     "de": "die Jiaozi (Teigtaschen)",
+     "pt": "o guioza; o jiaozi"
+    },
+    {
+     "w": "太好了",
+     "p": "tài hǎo le",
+     "en": "great! wonderful!",
+     "de": "super! toll!",
+     "pt": "que ótimo! que bom!"
+    },
+    {
+     "w": "意思",
+     "p": "yì si",
+     "en": "meaning",
+     "de": "die Bedeutung",
+     "pt": "o significado"
+    },
+    {
+     "w": "网上",
+     "p": "wǎng shàng",
+     "en": "online; on the internet",
+     "de": "im Internet; online",
+     "pt": "na internet; online"
+    },
+    {
+     "w": "伦敦",
+     "p": "Lún dūn",
+     "en": "London",
+     "de": "London",
+     "pt": "Londres"
+    },
+    {
+     "w": "中午",
+     "p": "zhōng wǔ",
+     "en": "noon; midday",
+     "de": "der Mittag",
+     "pt": "o meio-dia"
+    },
+    {
+     "w": "晚上",
+     "p": "wǎn shang",
+     "en": "evening; night",
+     "de": "der Abend",
+     "pt": "a noite"
+    }
+   ],
+   "grammar": "的 can link a short description to a noun: 我做的饺子 'the dumplings (that) I made'. The description (我做) comes first, then 的, then the noun (饺子).",
+   "grammar_de": "的 kann eine kurze Beschreibung mit einem Nomen verbinden: 我做的饺子 „die Jiaozi, die ich gemacht habe“. Die Beschreibung (我做) steht vorne, dann 的, dann das Nomen (饺子).",
+   "grammar_pt": "的 pode ligar uma descrição curta a um substantivo: 我做的饺子 “os guiozas que eu fiz”. A descrição (我做) vem primeiro, depois 的, e depois o substantivo (饺子).",
+   "questions": [
+    "艾米丽做了什么？",
+    "在网上，666是什么意思？",
+    "北京现在几点？"
+   ],
+   "sources": []
+  }
+ ]
+}
