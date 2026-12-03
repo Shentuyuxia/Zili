@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-03",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "zh",
+   "level": "HSK2",
+   "kind": "story",
+   "section": "学习与工作",
+   "title": "咖啡馆里的中文课",
+   "title_en": "A Chinese lesson in the café",
+   "title_de": "Chinesischunterricht im Café",
+   "title_pt": "Uma aula de chinês no café",
+   "paragraphs": [
+    "卢卡斯是巴西人，住在圣保罗。他白天在大学上课，晚上在一家咖啡馆打工。他也在学习中文，但是他觉得说中文很难。",
+    "有一天晚上，一位中国阿姨来喝咖啡。卢卡斯有点儿紧张，可是他还是用中文说：“您好！您要喝什么？”阿姨笑着说：“你会说中文！我要一杯咖啡，不要糖。”",
+    "从那天起，阿姨每个星期二都来。她教卢卡斯新的词，卢卡斯教她说葡萄牙语。阿姨说：“巴西的咖啡真好喝！”",
+    "现在，卢卡斯一边做咖啡，一边听中文歌。他说：“打工的时候，我也在上课！”"
+   ],
+   "paragraphs_en": [
+    "Lucas is Brazilian and lives in São Paulo. During the day he has classes at university, and in the evening he works part-time in a café. He is also learning Chinese, but he finds speaking Chinese very hard.",
+    "One evening, a Chinese lady came in for a coffee. Lucas was a little nervous, but he still said in Chinese: “Hello! What would you like to drink?” The lady smiled and said: “You can speak Chinese! I'd like a coffee, no sugar.”",
+    "From that day on, the lady came every Tuesday. She taught Lucas new words, and Lucas taught her to speak Portuguese. The lady said: “Brazilian coffee is really good!”",
+    "Now Lucas listens to Chinese songs while he makes coffee. He says: “Even when I'm at work, I'm in class!”"
+   ],
+   "paragraphs_de": [
+    "Lucas ist Brasilianer und wohnt in São Paulo. Tagsüber hat er Vorlesungen an der Uni, abends jobbt er in einem Café. Er lernt auch Chinesisch, aber er findet Chinesischsprechen sehr schwer.",
+    "Eines Abends kam eine chinesische Dame auf einen Kaffee vorbei. Lucas war ein bisschen nervös, aber er sagte trotzdem auf Chinesisch: „Guten Tag! Was möchten Sie trinken?“ Die Dame lächelte und sagte: „Du kannst ja Chinesisch! Ich hätte gern einen Kaffee, ohne Zucker.“",
+    "Von diesem Tag an kam die Dame jeden Dienstag. Sie brachte Lucas neue Wörter bei, und Lucas brachte ihr Portugiesisch bei. Die Dame sagte: „Brasilianischer Kaffee schmeckt wirklich gut!“",
+    "Jetzt hört Lucas chinesische Lieder, während er Kaffee macht. Er sagt: „Auch wenn ich arbeite, habe ich Unterricht!“"
+   ],
+   "paragraphs_pt": [
+    "O Lucas é brasileiro e mora em São Paulo. De dia ele tem aula na faculdade e, à noite, trabalha meio período numa cafeteria. Ele também está aprendendo chinês, mas acha muito difícil falar chinês.",
+    "Uma noite, uma senhora chinesa entrou para tomar um café. O Lucas ficou um pouco nervoso, mas mesmo assim disse em chinês: “Olá! O que a senhora vai beber?” A senhora sorriu e disse: “Você fala chinês! Eu quero um café, sem açúcar.”",
+    "Daquele dia em diante, a senhora vinha toda terça-feira. Ela ensinava palavras novas ao Lucas, e o Lucas ensinava português para ela. A senhora disse: “O café do Brasil é muito gostoso!”",
+    "Agora o Lucas ouve músicas chinesas enquanto faz café. Ele diz: “Mesmo quando estou trabalhando, estou tendo aula!”"
+   ],
+   "glossary": [
+    {
+     "w": "打工",
+     "p": "dǎ gōng",
+     "en": "to work a part-time job",
+     "de": "jobben; einen Nebenjob haben",
+     "pt": "trabalhar meio período; fazer bico"
+    },
+    {
+     "w": "咖啡馆",
+     "p": "kā fēi guǎn",
+     "en": "café",
+     "de": "das Café",
+     "pt": "a cafeteria"
+    },
+    {
+     "w": "阿姨",
+     "p": "ā yí",
+     "en": "auntie (polite word for an older woman)",
+     "de": "die Tante (höfliche Anrede für eine ältere Frau)",
+     "pt": "a tia (forma educada para uma senhora)"
+    },
+    {
+     "w": "紧张",
+     "p": "jǐn zhāng",
+     "en": "nervous",
+     "de": "nervös",
+     "pt": "nervoso"
+    },
+    {
+     "w": "糖",
+     "p": "táng",
+     "en": "sugar",
+     "de": "der Zucker",
+     "pt": "o açúcar"
+    },
+    {
+     "w": "从那天起",
+     "p": "cóng nà tiān qǐ",
+     "en": "from that day on",
+     "de": "von diesem Tag an",
+     "pt": "daquele dia em diante"
+    },
+    {
+     "w": "葡萄牙语",
+     "p": "pú tao yá yǔ",
+     "en": "Portuguese (language)",
+     "de": "das Portugiesisch",
+     "pt": "o português"
+    },
+    {
+     "w": "一边……一边……",
+     "p": "yì biān yì biān",
+     "en": "while …, … (two actions at once)",
+     "de": "während …; gleichzeitig",
+     "pt": "enquanto …; ao mesmo tempo"
+    }
+   ],
+   "grammar": "一边 A，一边 B means doing A and B at the same time: 一边做咖啡，一边听中文歌 'makes coffee while listening to Chinese songs'. Both A and B are actions (verbs), and the subject comes only once, before the first 一边.",
+   "grammar_de": "一边 A，一边 B bedeutet, dass man A und B gleichzeitig tut: 一边做咖啡，一边听中文歌 „macht Kaffee und hört dabei chinesische Lieder“. A und B sind Handlungen (Verben), und das Subjekt steht nur einmal, vor dem ersten 一边.",
+   "grammar_pt": "一边 A，一边 B significa fazer A e B ao mesmo tempo: 一边做咖啡，一边听中文歌 “faz café enquanto ouve músicas chinesas”. A e B são ações (verbos), e o sujeito aparece só uma vez, antes do primeiro 一边.",
+   "questions": [
+    "卢卡斯晚上在哪儿打工？",
+    "阿姨要什么样的咖啡？",
+    "阿姨教卢卡斯什么？卢卡斯教阿姨什么？"
+   ],
+   "sources": []
+  }
+ ]
+}
