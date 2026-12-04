@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-03T03:38:22Z",
+ "updated": "2026-12-04T03:38:28Z",
  "days": [
+  {
+   "date": "2026-12-04",
+   "items": [
+    {
+     "i": 0,
+     "lang": "zh",
+     "title": "里约海边的足排球",
+     "kind": "feature",
+     "level": "HSK3"
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "items": [

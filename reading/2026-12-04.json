@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-04",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "zh",
+   "level": "HSK3",
+   "kind": "feature",
+   "section": "休闲",
+   "title": "里约海边的足排球",
+   "title_en": "Footvolley on the beach in Rio",
+   "title_de": "Fußvolleyball am Strand von Rio",
+   "title_pt": "Futevôlei na praia do Rio",
+   "dek": "十二月的里约热内卢是夏天，海边有一种很特别的运动。",
+   "paragraphs": [
+    "十二月，很多国家已经很冷了，可是在巴西的里约热内卢，现在是夏天。周末的早上，科帕卡巴纳海滩上已经有很多人。有人在跑步，有人在游泳，还有一些人站在网子两边，正踢着一个球。",
+    "这种运动叫“足排球”，葡萄牙语叫 futevôlei。它很像排球，可是不能用手，只能用脚、头和胸。一般每边两个人，球不能掉在沙子上。很多人说，这种运动是上个世纪六十年代从里约的海边开始的。",
+    "我的巴西朋友 Lucas 从小就喜欢踢足排球。他说，在沙子上跑比在草地上跑累多了，可是踢完以后跳进大海，就一点儿也不累了。上个周末，他把我也带去了。我试了好几次，球都飞到了别的地方。大家都笑了，我也笑了。",
+    "那天我才知道，足排球不只是一种比赛，也是和朋友一起过周末的好方法。踢完球，大家坐在海边，喝着冰的椰子水，一边聊天一边看海。一个上午很快就过去了。"
+   ],
+   "paragraphs_en": [
+    "In December it is already cold in many countries, but in Rio de Janeiro in Brazil it is summer now. On weekend mornings there are already lots of people on Copacabana beach. Some are running, some are swimming, and some are standing on either side of a net, kicking a ball.",
+    "This sport is called “footvolley”, futevôlei in Portuguese. It is a lot like volleyball, but you can't use your hands – only your feet, head and chest. Usually there are two players on each side, and the ball must not fall onto the sand. Many people say the sport began on the beaches of Rio in the 1960s.",
+    "My Brazilian friend Lucas has loved playing footvolley since he was a child. He says running on sand is much more tiring than running on grass, but if you jump into the sea after playing, you aren't tired at all. Last weekend he took me along too. I tried quite a few times, and every time the ball flew off somewhere else. Everyone laughed, and so did I.",
+    "That day I realised that footvolley is not just a game – it is also a great way to spend the weekend with friends. After playing, everyone sits by the sea, drinking ice-cold coconut water, chatting and looking at the waves. The morning goes by very quickly."
+   ],
+   "paragraphs_de": [
+    "Im Dezember ist es in vielen Ländern schon kalt, aber in Rio de Janeiro in Brasilien ist jetzt Sommer. Am Wochenende sind morgens schon viele Leute am Strand von Copacabana. Manche joggen, manche schwimmen, und einige stehen auf beiden Seiten eines Netzes und spielen sich einen Ball mit dem Fuß zu.",
+    "Diese Sportart heißt „Fußvolleyball“, auf Portugiesisch futevôlei. Sie ist dem Volleyball sehr ähnlich, aber man darf die Hände nicht benutzen – nur Füße, Kopf und Brust. Meistens spielen zwei Leute auf jeder Seite, und der Ball darf nicht in den Sand fallen. Viele sagen, dass dieser Sport in den 1960er-Jahren an den Stränden von Rio entstanden ist.",
+    "Mein brasilianischer Freund Lucas spielt schon seit seiner Kindheit gern Fußvolleyball. Er sagt, im Sand zu laufen ist viel anstrengender als auf Rasen, aber wenn man nach dem Spiel ins Meer springt, ist man überhaupt nicht mehr müde. Letztes Wochenende hat er mich auch mitgenommen. Ich habe es ziemlich oft versucht, und jedes Mal ist der Ball irgendwo anders hingeflogen. Alle haben gelacht, und ich auch.",
+    "An dem Tag habe ich verstanden: Fußvolleyball ist nicht nur ein Wettkampf, sondern auch eine schöne Art, mit Freunden das Wochenende zu verbringen. Nach dem Spiel sitzen alle am Meer, trinken eiskaltes Kokoswasser, plaudern und schauen aufs Meer. Der Vormittag vergeht ganz schnell."
+   ],
+   "paragraphs_pt": [
+    "Em dezembro já faz frio em muitos países, mas no Rio de Janeiro, no Brasil, agora é verão. No fim de semana, logo de manhã, a praia de Copacabana já está cheia de gente. Uns estão correndo, outros estão nadando, e alguns estão dos dois lados de uma rede, chutando uma bola.",
+    "Esse esporte se chama “futevôlei” (em chinês, “足排球”). É muito parecido com o vôlei, mas não pode usar as mãos – só os pés, a cabeça e o peito. Normalmente são duas pessoas de cada lado, e a bola não pode cair na areia. Muita gente diz que esse esporte começou nas praias do Rio, nos anos 1960.",
+    "Meu amigo brasileiro Lucas gosta de jogar futevôlei desde criança. Ele diz que correr na areia cansa muito mais do que correr na grama, mas, depois do jogo, é só pular no mar que o cansaço passa todo. No último fim de semana, ele me levou junto. Tentei várias vezes, e a bola sempre voava para outro lugar. Todo mundo riu, e eu também.",
+    "Naquele dia eu entendi que o futevôlei não é só uma competição: é também um ótimo jeito de passar o fim de semana com os amigos. Depois do jogo, todo mundo senta perto do mar, toma uma água de coco bem gelada, conversa e fica olhando o mar. A manhã passa voando."
+   ],
+   "glossary": [
+    {
+     "w": "海滩",
+     "p": "hǎi tān",
+     "en": "beach",
+     "de": "der Strand",
+     "pt": "a praia"
+    },
+    {
+     "w": "网子",
+     "p": "wǎng zi",
+     "en": "net",
+     "de": "das Netz",
+     "pt": "a rede"
+    },
+    {
+     "w": "排球",
+     "p": "pái qiú",
+     "en": "volleyball",
+     "de": "der Volleyball",
+     "pt": "o vôlei"
+    },
+    {
+     "w": "胸",
+     "p": "xiōng",
+     "en": "chest",
+     "de": "die Brust",
+     "pt": "o peito"
+    },
+    {
+     "w": "沙子",
+     "p": "shā zi",
+     "en": "sand",
+     "de": "der Sand",
+     "pt": "a areia"
+    },
+    {
+     "w": "世纪",
+     "p": "shì jì",
+     "en": "century",
+     "de": "das Jahrhundert",
+     "pt": "o século"
+    },
+    {
+     "w": "年代",
+     "p": "nián dài",
+     "en": "decade (e.g. 六十年代 'the sixties')",
+     "de": "das Jahrzehnt (六十年代 = die Sechzigerjahre)",
+     "pt": "a década (六十年代 = os anos 60)"
+    },
+    {
+     "w": "草地",
+     "p": "cǎo dì",
+     "en": "grass; lawn",
+     "de": "der Rasen; die Wiese",
+     "pt": "a grama; o gramado"
+    },
+    {
+     "w": "大海",
+     "p": "dà hǎi",
+     "en": "the sea",
+     "de": "das Meer",
+     "pt": "o mar"
+    },
+    {
+     "w": "椰子水",
+     "p": "yē zi shuǐ",
+     "en": "coconut water",
+     "de": "das Kokoswasser",
+     "pt": "a água de coco"
+    }
+   ],
+   "grammar": "A 比 B + adjective + 多了 means 'A is much more … than B': 在沙子上跑比在草地上跑累多了 'running on sand is much more tiring than running on grass'. 多了 goes after the adjective; don't put 很 before it.",
+   "grammar_de": "A 比 B + Adjektiv + 多了 bedeutet „A ist viel … als B“: 在沙子上跑比在草地上跑累多了 „Im Sand laufen ist viel anstrengender als auf Rasen“. 多了 steht nach dem Adjektiv; 很 darf davor nicht stehen.",
+   "grammar_pt": "A 比 B + adjetivo + 多了 significa “A é muito mais … do que B”: 在沙子上跑比在草地上跑累多了 “correr na areia cansa muito mais do que correr na grama”. 多了 vem depois do adjetivo; não se usa 很 antes dele.",
+   "questions": [
+    "十二月的里约热内卢是什么季节？",
+    "踢足排球的时候，可以用身体的哪些地方？",
+    "踢完球以后，大家做什么？"
+   ],
+   "sources": []
+  }
+ ]
+}
