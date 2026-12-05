@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-04T03:38:28Z",
+ "updated": "2026-12-05T03:38:52Z",
  "days": [
+  {
+   "date": "2026-12-05",
+   "items": [
+    {
+     "i": 0,
+     "lang": "zh",
+     "title": "门口的靴子",
+     "kind": "dialogue",
+     "level": "HSK4"
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "items": [
