@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-07",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "zh",
+   "level": "HSK1",
+   "kind": "feature",
+   "section": "城市生活",
+   "title": "我家楼下",
+   "title_en": "Downstairs from my home",
+   "title_de": "Unten in meinem Haus",
+   "title_pt": "No térreo do meu prédio",
+   "paragraphs": [
+    "我叫小月，我住在新加坡。我家在十二楼。楼下有很多店，也有很多人。",
+    "早上七点，楼下的咖啡店人很多。爸爸在这里喝咖啡，吃面包。",
+    "楼下还有一个小商店。我常常去那儿买水和水果。",
+    "下午，很多老人在楼下喝茶、说话。小朋友在那儿玩儿。我很喜欢我家楼下！"
+   ],
+   "paragraphs_en": [
+    "My name is Xiaoyue, and I live in Singapore. Our home is on the twelfth floor. Downstairs there are lots of shops, and lots of people too.",
+    "At seven in the morning, the coffee shop downstairs is very busy. Dad drinks coffee and eats bread here.",
+    "Downstairs there is also a little shop. I often go there to buy water and fruit.",
+    "In the afternoon, many old people drink tea and chat downstairs. Children play there. I really like the place downstairs from my home!"
+   ],
+   "paragraphs_de": [
+    "Ich heiße Xiaoyue und wohne in Singapur. Unsere Wohnung ist im zwölften Stock. Unten im Haus gibt es viele Läden und auch viele Leute.",
+    "Um sieben Uhr morgens ist im Café unten viel los. Papa trinkt hier Kaffee und isst Brot.",
+    "Unten gibt es auch einen kleinen Laden. Dort kaufe ich oft Wasser und Obst.",
+    "Am Nachmittag trinken viele ältere Leute unten Tee und unterhalten sich. Kinder spielen dort. Ich mag es sehr unten in meinem Haus!"
+   ],
+   "paragraphs_pt": [
+    "Eu me chamo Xiaoyue e moro em Singapura. Minha casa fica no décimo segundo andar. No térreo tem muitas lojas e também muita gente.",
+    "Às sete da manhã, o café lá embaixo fica cheio. O papai toma café e come pão aqui.",
+    "Lá embaixo também tem uma lojinha. Eu sempre vou lá comprar água e frutas.",
+    "À tarde, muitos idosos tomam chá e conversam lá embaixo. As crianças brincam ali. Eu gosto muito do térreo do meu prédio!"
+   ],
+   "glossary": [
+    {
+     "w": "楼下",
+     "p": "lóu xià",
+     "en": "downstairs",
+     "de": "unten (im Haus)",
+     "pt": "lá embaixo; o térreo"
+    },
+    {
+     "w": "楼",
+     "p": "lóu",
+     "en": "floor; storey; building",
+     "de": "der Stock; das Gebäude",
+     "pt": "o andar; o prédio"
+    },
+    {
+     "w": "店",
+     "p": "diàn",
+     "en": "shop; store",
+     "de": "der Laden",
+     "pt": "a loja"
+    },
+    {
+     "w": "咖啡店",
+     "p": "kā fēi diàn",
+     "en": "coffee shop; café",
+     "de": "das Café",
+     "pt": "o café (lugar)"
+    },
+    {
+     "w": "商店",
+     "p": "shāng diàn",
+     "en": "shop; store",
+     "de": "das Geschäft",
+     "pt": "a loja"
+    },
+    {
+     "w": "常常",
+     "p": "cháng cháng",
+     "en": "often",
+     "de": "oft",
+     "pt": "sempre; com frequência"
+    },
+    {
+     "w": "老人",
+     "p": "lǎo rén",
+     "en": "old people; the elderly",
+     "de": "ältere Leute",
+     "pt": "os idosos"
+    },
+    {
+     "w": "小朋友",
+     "p": "xiǎo péng you",
+     "en": "child; kid",
+     "de": "das Kind",
+     "pt": "a criança"
+    }
+   ],
+   "grammar": "在 + place + verb says where an action happens: 爸爸在这里喝咖啡 'Dad drinks coffee here'. The place comes before the verb, not at the end of the sentence as in English.",
+   "grammar_de": "在 + Ort + Verb sagt, wo etwas passiert: 爸爸在这里喝咖啡 „Papa trinkt hier Kaffee“. Der Ort steht vor dem Verb.",
+   "grammar_pt": "在 + lugar + verbo diz onde a ação acontece: 爸爸在这里喝咖啡 'O papai toma café aqui'. O lugar vem antes do verbo, não no fim da frase como em português.",
+   "questions": [
+    "小月住在哪儿？她家在几楼？",
+    "早上，爸爸在楼下做什么？",
+    "小月常常去小商店买什么？"
+   ],
+   "sources": []
+  }
+ ]
+}
