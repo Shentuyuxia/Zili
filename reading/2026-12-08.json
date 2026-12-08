@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-08",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "zh",
+   "level": "HSK2",
+   "kind": "dialogue",
+   "section": "饮食",
+   "title": "桌子上的纸巾",
+   "title_en": "The tissues on the table",
+   "title_de": "Die Taschentücher auf dem Tisch",
+   "title_pt": "Os lenços na mesa",
+   "paragraphs": [
+    "小月：Emily，这里就是小贩中心。我们中午在这里吃饭吧！",
+    "Emily：哇，人真多！这么多小店，都是卖吃的吗？",
+    "小月：对。有海南鸡饭，有面，还有很多水果和饮料。",
+    "Emily：你看，那张桌子旁边没有人，为什么桌子上有一包纸巾？",
+    "小月：因为位子已经有人了，所以放一包纸巾。这是新加坡人的习惯。",
+    "Emily：真有意思！那我们找一张空桌子，也放一包吧。",
+    "小月：好。你坐这儿等我，我去买两份鸡饭。",
+    "Emily：我还想喝一杯冰咖啡。这里太热了！",
+    "小月：没问题。十二月的新加坡也很热，但是有冰咖啡，就不怕热了。"
+   ],
+   "paragraphs_en": [
+    "Xiaoyue: Emily, this is the hawker centre. Let's have lunch here!",
+    "Emily: Wow, so many people! So many little stalls — do they all sell food?",
+    "Xiaoyue: Yes. There's Hainanese chicken rice, noodles, and lots of fruit and drinks too.",
+    "Emily: Look, nobody is sitting at that table, so why is there a packet of tissues on it?",
+    "Xiaoyue: Because the seat is already taken, so they put a packet of tissues there. It's a Singaporean habit.",
+    "Emily: How interesting! Then let's find an empty table and put a packet down too.",
+    "Xiaoyue: OK. You sit here and wait for me, I'll go and buy two portions of chicken rice.",
+    "Emily: I'd also like an iced coffee. It's so hot here!",
+    "Xiaoyue: No problem. Singapore is hot in December too, but with an iced coffee you won't mind the heat."
+   ],
+   "paragraphs_de": [
+    "Xiaoyue: Emily, das hier ist das Hawker Centre. Lass uns hier zu Mittag essen!",
+    "Emily: Wow, so viele Leute! So viele kleine Stände – verkaufen die alle Essen?",
+    "Xiaoyue: Ja. Es gibt Hainan-Hühnchenreis, Nudeln und auch viel Obst und Getränke.",
+    "Emily: Schau mal, an dem Tisch da sitzt niemand – warum liegt dann eine Packung Taschentücher darauf?",
+    "Xiaoyue: Weil der Platz schon besetzt ist, deshalb legt man eine Packung Taschentücher hin. Das ist eine Gewohnheit in Singapur.",
+    "Emily: Wie spannend! Dann suchen wir uns einen freien Tisch und legen auch eine Packung hin.",
+    "Xiaoyue: Gut. Setz dich hierhin und warte auf mich, ich hole zwei Portionen Hühnchenreis.",
+    "Emily: Ich möchte auch noch einen Eiskaffee. Es ist so heiß hier!",
+    "Xiaoyue: Kein Problem. Auch im Dezember ist es in Singapur sehr heiß, aber mit einem Eiskaffee macht einem die Hitze nichts aus."
+   ],
+   "paragraphs_pt": [
+    "Xiaoyue: Emily, aqui é o hawker centre. Vamos almoçar aqui!",
+    "Emily: Nossa, quanta gente! Tantas barraquinhas — todas vendem comida?",
+    "Xiaoyue: Sim. Tem arroz com frango de Hainan, macarrão e também muitas frutas e bebidas.",
+    "Emily: Olha, não tem ninguém naquela mesa, então por que tem um pacotinho de lenços em cima dela?",
+    "Xiaoyue: Porque o lugar já está ocupado, por isso deixam um pacotinho de lenços. É um costume dos cingapurianos.",
+    "Emily: Que interessante! Então vamos achar uma mesa vazia e deixar um pacotinho também.",
+    "Xiaoyue: Tá bom. Senta aqui e me espera, eu vou comprar duas porções de arroz com frango.",
+    "Emily: Eu também quero um café gelado. Aqui está calor demais!",
+    "Xiaoyue: Sem problema. Em dezembro Cingapura também é muito quente, mas com um café gelado o calor nem incomoda."
+   ],
+   "glossary": [
+    {
+     "w": "小贩中心",
+     "p": "xiǎo fàn zhōng xīn",
+     "en": "hawker centre (food court with many small stalls)",
+     "de": "das Hawker Centre (Garküchenhalle)",
+     "pt": "o hawker centre (praça de comida com barracas)"
+    },
+    {
+     "w": "饮料",
+     "p": "yǐn liào",
+     "en": "drink; beverage",
+     "de": "das Getränk",
+     "pt": "a bebida"
+    },
+    {
+     "w": "纸巾",
+     "p": "zhǐ jīn",
+     "en": "tissue; paper napkin",
+     "de": "das Taschentuch (aus Papier)",
+     "pt": "o lenço de papel"
+    },
+    {
+     "w": "位子",
+     "p": "wèi zi",
+     "en": "seat; place",
+     "de": "der Platz; der Sitzplatz",
+     "pt": "o lugar; o assento"
+    },
+    {
+     "w": "习惯",
+     "p": "xí guàn",
+     "en": "habit; custom",
+     "de": "die Gewohnheit",
+     "pt": "o hábito; o costume"
+    },
+    {
+     "w": "空",
+     "p": "kōng",
+     "en": "empty; free (not taken)",
+     "de": "leer; frei",
+     "pt": "vazio; livre"
+    },
+    {
+     "w": "份",
+     "p": "fèn",
+     "en": "measure word for portions",
+     "de": "Zählwort für Portionen",
+     "pt": "classificador para porções"
+    },
+    {
+     "w": "怕",
+     "p": "pà",
+     "en": "to be afraid of; to mind",
+     "de": "Angst haben vor; etwas ausmachen",
+     "pt": "ter medo de; se incomodar com"
+    }
+   ],
+   "grammar": "因为 A，所以 B means 'because A, (so) B'. Chinese often uses both words together, where English uses only one: 因为位子已经有人了，所以放一包纸巾 'because the seat is taken, (so) people put down a packet of tissues'.",
+   "grammar_de": "因为 A，所以 B bedeutet „weil A, (deshalb) B“. Im Chinesischen stehen oft beide Wörter zusammen, wo das Deutsche nur eines braucht: 因为位子已经有人了，所以放一包纸巾 „weil der Platz besetzt ist, legt man (deshalb) eine Packung Taschentücher hin“.",
+   "grammar_pt": "因为 A，所以 B significa “porque A, (por isso) B“. Em chinês as duas palavras costumam aparecer juntas, onde o português usa só uma: 因为位子已经有人了，所以放一包纸巾 “porque o lugar está ocupado, (por isso) deixam um pacotinho de lenços“.",
+   "questions": [
+    "桌子上的纸巾是什么意思？",
+    "小月去买什么？",
+    "Emily想喝什么？为什么？"
+   ],
+   "sources": []
+  }
+ ]
+}
