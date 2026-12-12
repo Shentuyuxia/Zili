@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-12",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "zh",
+   "level": "HSK1",
+   "kind": "story",
+   "section": "文化与节日",
+   "title": "二十四个小门",
+   "title_en": "Twenty-four little doors",
+   "title_de": "Vierundzwanzig kleine Türchen",
+   "title_pt": "Vinte e quatro portinhas",
+   "paragraphs": [
+    "今天是十二月十二日，星期六。小月七岁，她和爸爸妈妈住在德国。",
+    "小月家有一个圣诞日历。日历上有二十四个小门。十二月一日到二十四日，小月每天开一个门。",
+    "今天早上，小月开了第十二个门。门里有什么？有一个小巧克力！小月很高兴。",
+    "妈妈说：“还有十二个门。”小月说：“我想快点儿开完！”"
+   ],
+   "paragraphs_en": [
+    "Today is the twelfth of December, a Saturday. Xiaoyue is seven years old. She lives in Germany with her mum and dad.",
+    "Xiaoyue's family has an Advent calendar. The calendar has twenty-four little doors. From the first to the twenty-fourth of December, Xiaoyue opens one door every day.",
+    "This morning Xiaoyue opened the twelfth door. What is inside? A little piece of chocolate! Xiaoyue is very happy.",
+    "Mum says, “There are still twelve doors.” Xiaoyue says, “I want to open them all quickly!”"
+   ],
+   "paragraphs_de": [
+    "Heute ist der zwölfte Dezember, ein Samstag. Xiaoyue ist sieben Jahre alt. Sie wohnt mit Mama und Papa in Deutschland.",
+    "Xiaoyues Familie hat einen Adventskalender. Auf dem Kalender sind vierundzwanzig kleine Türchen. Vom ersten bis zum vierundzwanzigsten Dezember öffnet Xiaoyue jeden Tag ein Türchen.",
+    "Heute Morgen hat Xiaoyue das zwölfte Türchen geöffnet. Was ist darin? Ein kleines Stück Schokolade! Xiaoyue freut sich sehr.",
+    "Mama sagt: „Es sind noch zwölf Türchen.“ Xiaoyue sagt: „Ich will sie ganz schnell alle aufmachen!“"
+   ],
+   "paragraphs_pt": [
+    "Hoje é doze de dezembro, um sábado. Xiaoyue tem sete anos. Ela mora na Alemanha com o pai e a mãe.",
+    "A família de Xiaoyue tem um calendário do Advento. No calendário há vinte e quatro portinhas. Do dia primeiro ao dia vinte e quatro de dezembro, Xiaoyue abre uma portinha por dia.",
+    "Hoje de manhã, Xiaoyue abriu a décima segunda portinha. O que tem dentro? Um chocolatinho! Xiaoyue fica muito feliz.",
+    "A mãe diz: “Ainda faltam doze portinhas.” Xiaoyue diz: “Quero abrir todas bem rápido!”"
+   ],
+   "glossary": [
+    {
+     "w": "德国",
+     "p": "Dé guó",
+     "en": "Germany",
+     "de": "Deutschland",
+     "pt": "a Alemanha"
+    },
+    {
+     "w": "圣诞日历",
+     "p": "shèng dàn rì lì",
+     "en": "Advent calendar",
+     "de": "der Adventskalender",
+     "pt": "o calendário do Advento"
+    },
+    {
+     "w": "门",
+     "p": "mén",
+     "en": "door",
+     "de": "die Tür",
+     "pt": "a porta"
+    },
+    {
+     "w": "每天",
+     "p": "měi tiān",
+     "en": "every day",
+     "de": "jeden Tag",
+     "pt": "todo dia"
+    },
+    {
+     "w": "开",
+     "p": "kāi",
+     "en": "to open",
+     "de": "öffnen; aufmachen",
+     "pt": "abrir"
+    },
+    {
+     "w": "第",
+     "p": "dì",
+     "en": "(ordinal prefix) -th",
+     "de": "(Ordnungszahl) -te",
+     "pt": "(ordinal) -º"
+    },
+    {
+     "w": "巧克力",
+     "p": "qiǎo kè lì",
+     "en": "chocolate",
+     "de": "die Schokolade",
+     "pt": "o chocolate"
+    },
+    {
+     "w": "快点儿",
+     "p": "kuài diǎn r",
+     "en": "a bit faster; quickly",
+     "de": "schneller; schnell",
+     "pt": "mais rápido; logo"
+    }
+   ],
+   "grammar": "第 + number + measure word makes an ordinal: 第十二个门 'the twelfth door'. Without 第, 十二个门 just means 'twelve doors'.",
+   "grammar_de": "第 + Zahl + Zählwort bildet eine Ordnungszahl: 第十二个门 „das zwölfte Türchen“. Ohne 第 heißt 十二个门 einfach „zwölf Türchen“.",
+   "grammar_pt": "第 + número + classificador forma um ordinal: 第十二个门 “a décima segunda porta”. Sem 第, 十二个门 significa só “doze portas”.",
+   "questions": [
+    "小月家有什么？",
+    "今天小月开了第几个门？",
+    "门里有什么？"
+   ],
+   "sources": []
+  }
+ ]
+}
