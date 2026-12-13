@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-13",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "zh",
+   "level": "HSK2",
+   "kind": "dialogue",
+   "section": "自然与生活",
+   "title": "十二月的夏天",
+   "title_en": "Summer in December",
+   "title_de": "Sommer im Dezember",
+   "title_pt": "Verão em dezembro",
+   "paragraphs": [
+    "小月：Lucas，你好！你看，北京今天下雪了。",
+    "Lucas：真漂亮！我在圣保罗，这里很热，三十二度。",
+    "小月：什么？十二月是冬天啊！",
+    "Lucas：在北京是冬天，但是在巴西，十二月是夏天。",
+    "小月：为什么？",
+    "Lucas：因为巴西在地球的南边，所以你们的冬天是我们的夏天。",
+    "小月：太有意思了！那你今天做什么？",
+    "Lucas：我和朋友去游泳，还要吃冰淇淋。",
+    "小月：真好！北京下午五点多天就黑了。",
+    "Lucas：这里晚上六点半天还很亮呢。你明年十二月来巴西玩吧！",
+    "小月：好啊！那我不穿大衣，穿T恤！"
+   ],
+   "paragraphs_en": [
+    "Xiaoyue: Hi, Lucas! Look, it snowed in Beijing today.",
+    "Lucas: So pretty! I'm in São Paulo, and it's very hot here — thirty-two degrees.",
+    "Xiaoyue: What? December is winter!",
+    "Lucas: In Beijing it's winter, but in Brazil December is summer.",
+    "Xiaoyue: Why?",
+    "Lucas: Because Brazil is in the southern part of the Earth, so your winter is our summer.",
+    "Xiaoyue: That's so interesting! So what are you doing today?",
+    "Lucas: I'm going swimming with friends, and we're also going to eat ice cream.",
+    "Xiaoyue: Lucky you! In Beijing it's already dark a little after five in the afternoon.",
+    "Lucas: Here it's still very light at half past six in the evening. Come and visit Brazil next December!",
+    "Xiaoyue: OK! Then I won't wear a coat — I'll wear a T-shirt!"
+   ],
+   "paragraphs_de": [
+    "Xiaoyue: Hallo, Lucas! Schau mal, in Peking hat es heute geschneit.",
+    "Lucas: Wie schön! Ich bin in São Paulo, hier ist es sehr heiß – zweiunddreißig Grad.",
+    "Xiaoyue: Was? Im Dezember ist doch Winter!",
+    "Lucas: In Peking ist Winter, aber in Brasilien ist der Dezember ein Sommermonat.",
+    "Xiaoyue: Warum?",
+    "Lucas: Weil Brasilien im Süden der Erde liegt, ist euer Winter unser Sommer.",
+    "Xiaoyue: Wie spannend! Und was machst du heute?",
+    "Lucas: Ich gehe mit Freunden schwimmen, und wir essen auch noch Eis.",
+    "Xiaoyue: Wie schön! In Peking ist es schon kurz nach fünf Uhr nachmittags dunkel.",
+    "Lucas: Hier ist es um halb sieben abends noch ganz hell. Komm doch nächsten Dezember nach Brasilien!",
+    "Xiaoyue: Gern! Dann ziehe ich keinen Mantel an, sondern ein T-Shirt!"
+   ],
+   "paragraphs_pt": [
+    "Xiaoyue: Oi, Lucas! Olha, hoje nevou em Pequim.",
+    "Lucas: Que lindo! Eu estou em São Paulo, aqui está muito quente — trinta e dois graus.",
+    "Xiaoyue: O quê? Dezembro é inverno!",
+    "Lucas: Em Pequim é inverno, mas no Brasil dezembro é verão.",
+    "Xiaoyue: Por quê?",
+    "Lucas: Porque o Brasil fica no sul da Terra, então o inverno de vocês é o nosso verão.",
+    "Xiaoyue: Que interessante! E o que você vai fazer hoje?",
+    "Lucas: Vou nadar com uns amigos, e ainda vamos tomar sorvete.",
+    "Xiaoyue: Que bom! Em Pequim já fica escuro um pouco depois das cinco da tarde.",
+    "Lucas: Aqui às seis e meia da tarde ainda está bem claro. Vem pro Brasil em dezembro do ano que vem!",
+    "Xiaoyue: Combinado! Então eu não vou usar casaco, vou de camiseta!"
+   ],
+   "glossary": [
+    {
+     "w": "下雪",
+     "p": "xià xuě",
+     "en": "to snow",
+     "de": "schneien",
+     "pt": "nevar"
+    },
+    {
+     "w": "夏天",
+     "p": "xià tiān",
+     "en": "summer",
+     "de": "der Sommer",
+     "pt": "o verão"
+    },
+    {
+     "w": "冬天",
+     "p": "dōng tiān",
+     "en": "winter",
+     "de": "der Winter",
+     "pt": "o inverno"
+    },
+    {
+     "w": "地球",
+     "p": "dì qiú",
+     "en": "the Earth",
+     "de": "die Erde",
+     "pt": "a Terra"
+    },
+    {
+     "w": "南边",
+     "p": "nán bian",
+     "en": "south; southern side",
+     "de": "der Süden; die Südseite",
+     "pt": "o sul; o lado sul"
+    },
+    {
+     "w": "冰淇淋",
+     "p": "bīng qí lín",
+     "en": "ice cream",
+     "de": "das Eis; die Eiscreme",
+     "pt": "o sorvete"
+    },
+    {
+     "w": "天黑",
+     "p": "tiān hēi",
+     "en": "(it gets) dark",
+     "de": "dunkel werden",
+     "pt": "escurecer"
+    },
+    {
+     "w": "大衣",
+     "p": "dà yī",
+     "en": "(winter) coat",
+     "de": "der Mantel",
+     "pt": "o casaco"
+    }
+   ],
+   "grammar": "就 and 还 with a time show how the speaker feels about it. 五点多天就黑了 'it's already dark just after five' – 就 means earlier than expected. 六点半天还很亮 'it's still light at half past six' – 还 means something continues later than expected.",
+   "grammar_de": "就 und 还 nach einer Zeitangabe zeigen, wie der Sprecher die Zeit empfindet. 五点多天就黑了 „schon kurz nach fünf ist es dunkel“ – 就 heißt: früher als erwartet. 六点半天还很亮 „um halb sieben ist es noch hell“ – 还 heißt: etwas dauert länger an als erwartet.",
+   "grammar_pt": "就 e 还 depois de uma hora mostram o que o falante sente sobre ela. 五点多天就黑了 'pouco depois das cinco já está escuro' – 就 indica mais cedo do que o esperado. 六点半天还很亮 'às seis e meia ainda está claro' – 还 indica que algo continua mais tarde do que o esperado.",
+   "questions": [
+    "今天北京的天气怎么样？",
+    "为什么巴西的十二月是夏天？",
+    "Lucas今天要和朋友做什么？"
+   ],
+   "sources": []
+  }
+ ]
+}

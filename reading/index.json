@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-12T03:38:11Z",
+ "updated": "2026-12-13T03:38:20Z",
  "days": [
+  {
+   "date": "2026-12-13",
+   "items": [
+    {
+     "i": 0,
+     "lang": "zh",
+     "title": "十二月的夏天",
+     "kind": "dialogue",
+     "level": "HSK2"
+    }
+   ]
+  },
   {
    "date": "2026-12-12",
    "items": [
