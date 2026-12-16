@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-15T03:38:32Z",
+ "updated": "2026-12-16T03:39:02Z",
  "days": [
+  {
+   "date": "2026-12-16",
+   "items": [
+    {
+     "i": 0,
+     "lang": "zh",
+     "title": "屏幕那头的猫",
+     "kind": "feature",
+     "level": "HSK5"
+    }
+   ]
+  },
   {
    "date": "2026-12-15",
    "items": [
