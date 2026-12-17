@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-16T03:39:02Z",
+ "updated": "2026-12-17T03:38:23Z",
  "days": [
+  {
+   "date": "2026-12-17",
+   "items": [
+    {
+     "i": 0,
+     "lang": "zh",
+     "title": "阿姨，我要一碗面！",
+     "kind": "dialogue",
+     "level": "HSK1"
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "items": [

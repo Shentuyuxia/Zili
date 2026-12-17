@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-17",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "zh",
+   "level": "HSK1",
+   "kind": "dialogue",
+   "section": "学习与工作",
+   "title": "阿姨，我要一碗面！",
+   "title_en": "Auntie, a bowl of noodles, please!",
+   "title_de": "Tante, eine Schüssel Nudeln, bitte!",
+   "title_pt": "Tia, quero uma tigela de macarrão!",
+   "paragraphs": [
+    "小美：你好！我叫小美。欢迎来新加坡！",
+    "安娜：你好！我叫安娜，我是巴西人。",
+    "小美：现在九点半，我们去吃东西吧！",
+    "安娜：九点半吃午饭吗？",
+    "小美：不是午饭。我们七点半上课，现在休息。",
+    "安娜：我想吃面。我怎么说？",
+    "小美：你说：“阿姨，我要一碗面。”",
+    "安娜：阿姨，我要一碗面！谢谢！",
+    "小美：面好吃吗？",
+    "安娜：很好吃！明天我想说一个新句子。",
+    "小美：什么句子？",
+    "安娜：“阿姨，我要两碗面！”"
+   ],
+   "paragraphs_en": [
+    "Xiaomei: Hello! My name is Xiaomei. Welcome to Singapore!",
+    "Anna: Hello! My name is Anna, and I'm Brazilian.",
+    "Xiaomei: It's half past nine. Let's go and eat something!",
+    "Anna: You have lunch at half past nine?",
+    "Xiaomei: It's not lunch. Our classes start at half past seven, and now it's break time.",
+    "Anna: I'd like to eat noodles. How do I say it?",
+    "Xiaomei: You say: “Auntie, I'd like a bowl of noodles.”",
+    "Anna: Auntie, I'd like a bowl of noodles! Thank you!",
+    "Xiaomei: Are the noodles good?",
+    "Anna: Very good! Tomorrow I want to say a new sentence.",
+    "Xiaomei: What sentence?",
+    "Anna: “Auntie, I'd like two bowls of noodles!”"
+   ],
+   "paragraphs_de": [
+    "Xiaomei: Hallo! Ich heiße Xiaomei. Willkommen in Singapur!",
+    "Anna: Hallo! Ich heiße Anna und bin Brasilianerin.",
+    "Xiaomei: Es ist halb zehn. Komm, wir gehen etwas essen!",
+    "Anna: Um halb zehn esst ihr zu Mittag?",
+    "Xiaomei: Das ist kein Mittagessen. Unser Unterricht beginnt um halb acht, und jetzt ist Pause.",
+    "Anna: Ich möchte Nudeln essen. Wie sage ich das?",
+    "Xiaomei: Du sagst: „Tante, ich möchte eine Schüssel Nudeln.“",
+    "Anna: Tante, ich möchte eine Schüssel Nudeln! Danke!",
+    "Xiaomei: Schmecken die Nudeln?",
+    "Anna: Sehr gut! Morgen möchte ich einen neuen Satz sagen.",
+    "Xiaomei: Welchen Satz?",
+    "Anna: „Tante, ich möchte zwei Schüsseln Nudeln!“"
+   ],
+   "paragraphs_pt": [
+    "Xiaomei: Oi! Eu me chamo Xiaomei. Bem-vinda a Singapura!",
+    "Anna: Oi! Eu me chamo Anna e sou brasileira.",
+    "Xiaomei: São nove e meia. Vamos comer alguma coisa!",
+    "Anna: Vocês almoçam às nove e meia?",
+    "Xiaomei: Não é almoço. Nossas aulas começam às sete e meia, e agora é o intervalo.",
+    "Anna: Eu quero comer macarrão. Como eu digo isso?",
+    "Xiaomei: Você diz: “Tia, quero uma tigela de macarrão.”",
+    "Anna: Tia, quero uma tigela de macarrão! Obrigada!",
+    "Xiaomei: O macarrão está gostoso?",
+    "Anna: Muito gostoso! Amanhã quero dizer uma frase nova.",
+    "Xiaomei: Que frase?",
+    "Anna: “Tia, quero duas tigelas de macarrão!”"
+   ],
+   "glossary": [
+    {
+     "w": "欢迎",
+     "p": "huān yíng",
+     "en": "welcome; to welcome",
+     "de": "willkommen; willkommen heißen",
+     "pt": "bem-vindo, bem-vinda; dar as boas-vindas"
+    },
+    {
+     "w": "新加坡",
+     "p": "xīn jiā pō",
+     "en": "Singapore",
+     "de": "Singapur",
+     "pt": "Singapura"
+    },
+    {
+     "w": "巴西",
+     "p": "bā xī",
+     "en": "Brazil",
+     "de": "Brasilien",
+     "pt": "o Brasil"
+    },
+    {
+     "w": "上课",
+     "p": "shàng kè",
+     "en": "to have class; to start class",
+     "de": "Unterricht haben; mit dem Unterricht beginnen",
+     "pt": "ter aula; começar a aula"
+    },
+    {
+     "w": "休息",
+     "p": "xiū xi",
+     "en": "to take a break; to rest",
+     "de": "Pause machen; sich ausruhen",
+     "pt": "fazer uma pausa; descansar"
+    },
+    {
+     "w": "阿姨",
+     "p": "ā yí",
+     "en": "auntie (also a friendly way to address a woman of about your mother's age)",
+     "de": "die Tante (auch freundliche Anrede für eine Frau etwa im Alter der eigenen Mutter)",
+     "pt": "a tia (também um jeito simpático de chamar uma mulher mais ou menos da idade da sua mãe)"
+    },
+    {
+     "w": "碗",
+     "p": "wǎn",
+     "en": "bowl; a bowl of",
+     "de": "die Schüssel; eine Schüssel (voll)",
+     "pt": "a tigela; uma tigela de"
+    },
+    {
+     "w": "句子",
+     "p": "jù zi",
+     "en": "sentence",
+     "de": "der Satz",
+     "pt": "a frase"
+    }
+   ],
+   "grammar": "Number + measure word + noun: between a number and a thing, Chinese needs a small counting word. For noodles in a bowl it is 碗: 一碗面 'a bowl of noodles'. For 'two' of something, say 两, not 二: 两碗面 'two bowls of noodles'. With 我要 ('I'd like') in front, you can order food: 我要一碗面。",
+   "grammar_de": "Zahl + Zählwort + Nomen: Zwischen Zahl und Sache steht im Chinesischen ein kleines Zählwort. Bei Nudeln in der Schüssel ist es 碗: 一碗面 „eine Schüssel Nudeln“. Für „zwei“ von etwas sagt man 两, nicht 二: 两碗面 „zwei Schüsseln Nudeln“. Mit 我要 („ich möchte“) davor kann man Essen bestellen: 我要一碗面。",
+   "grammar_pt": "Número + classificador + substantivo: em chinês, entre o número e a coisa entra uma palavrinha de contagem. Para macarrão na tigela, é 碗: 一碗面 “uma tigela de macarrão”. Para “dois/duas” de alguma coisa, diz-se 两, e não 二: 两碗面 “duas tigelas de macarrão”. Com 我要 (“eu quero”) na frente, você já pode pedir comida: 我要一碗面。",
+   "questions": [
+    "安娜是哪国人？",
+    "他们几点上课？",
+    "明天安娜想吃几碗面？"
+   ],
+   "sources": []
+  }
+ ]
+}
