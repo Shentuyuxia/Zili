@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-18",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "zh",
+   "level": "HSK2",
+   "kind": "story",
+   "section": "休闲",
+   "title": "第一次滑冰",
+   "title_en": "Ice skating for the first time",
+   "title_de": "Zum ersten Mal Schlittschuh laufen",
+   "title_pt": "Patinando no gelo pela primeira vez",
+   "paragraphs": [
+    "十二月的伦敦很冷。星期六下午，Emily和朋友王明一起去公园滑冰。",
+    "王明以前没有滑过冰。他穿上冰鞋，站也站不好，一直拉着Emily的手。",
+    "“别怕，慢一点儿！”Emily笑着说。王明走了三步，就坐在了冰上。旁边一个小女孩也摔倒了，但是她马上站起来，又开始滑。",
+    "王明想：她这么小都不怕，我也可以！他慢慢站起来，再试一次。一个小时以后，他已经能自己滑了。",
+    "滑完冰，两个人去喝热巧克力。王明说：“今天真好玩，下个星期我们还来吧！”"
+   ],
+   "paragraphs_en": [
+    "London is very cold in December. On Saturday afternoon, Emily and her friend Wang Ming went ice skating in the park together.",
+    "Wang Ming had never been ice skating before. He put on the skates, couldn't even stand properly, and kept holding Emily's hand.",
+    "“Don't be scared — go a bit slower!” Emily said with a smile. Wang Ming took three steps and then sat down on the ice. A little girl next to them fell over too, but she got up right away and started skating again.",
+    "Wang Ming thought: She's so little and she isn't scared, so I can do it too! He slowly stood up and tried again. An hour later, he could already skate on his own.",
+    "After skating, the two of them went to drink hot chocolate. Wang Ming said: “Today was so much fun — let's come again next week!”"
+   ],
+   "paragraphs_de": [
+    "Im Dezember ist es in London sehr kalt. Am Samstagnachmittag gingen Emily und ihr Freund Wang Ming zusammen in den Park zum Schlittschuhlaufen.",
+    "Wang Ming war noch nie Schlittschuh gelaufen. Er zog die Schlittschuhe an, konnte nicht einmal richtig stehen und hielt die ganze Zeit Emilys Hand fest.",
+    "„Keine Angst, ein bisschen langsamer!“, sagte Emily lachend. Wang Ming machte drei Schritte und saß dann schon auf dem Eis. Ein kleines Mädchen daneben fiel auch hin, aber es stand sofort wieder auf und lief weiter.",
+    "Wang Ming dachte: Sie ist so klein und hat keine Angst – das kann ich auch! Er stand langsam auf und versuchte es noch einmal. Eine Stunde später konnte er schon allein laufen.",
+    "Nach dem Schlittschuhlaufen tranken die beiden heiße Schokolade. Wang Ming sagte: „Heute war es echt toll – lass uns nächste Woche wiederkommen!“"
+   ],
+   "paragraphs_pt": [
+    "Em dezembro faz muito frio em Londres. No sábado à tarde, Emily e o amigo Wang Ming foram juntos patinar no gelo no parque.",
+    "Wang Ming nunca tinha patinado no gelo. Ele calçou os patins, não conseguia nem ficar de pé direito e ficava segurando a mão da Emily.",
+    "“Não tenha medo, vai mais devagar!”, disse Emily, sorrindo. Wang Ming deu três passos e já caiu sentado no gelo. Uma menininha ao lado também caiu, mas se levantou na hora e começou a patinar de novo.",
+    "Wang Ming pensou: Ela é tão pequena e não tem medo — eu também consigo! Ele se levantou devagar e tentou mais uma vez. Uma hora depois, ele já conseguia patinar sozinho.",
+    "Depois de patinar, os dois foram tomar chocolate quente. Wang Ming disse: “Hoje foi muito divertido — vamos voltar semana que vem!”"
+   ],
+   "glossary": [
+    {
+     "w": "滑冰",
+     "p": "huá bīng",
+     "en": "to ice-skate; ice skating",
+     "de": "Schlittschuh laufen; das Eislaufen",
+     "pt": "patinar no gelo; a patinação no gelo"
+    },
+    {
+     "w": "冰鞋",
+     "p": "bīng xié",
+     "en": "ice skates",
+     "de": "der Schlittschuh",
+     "pt": "o patim de gelo"
+    },
+    {
+     "w": "拉",
+     "p": "lā",
+     "en": "to pull; to hold (a hand)",
+     "de": "ziehen; (die Hand) halten",
+     "pt": "puxar; segurar (a mão)"
+    },
+    {
+     "w": "怕",
+     "p": "pà",
+     "en": "to be afraid",
+     "de": "Angst haben",
+     "pt": "ter medo"
+    },
+    {
+     "w": "摔倒",
+     "p": "shuāi dǎo",
+     "en": "to fall over",
+     "de": "hinfallen",
+     "pt": "cair; levar um tombo"
+    },
+    {
+     "w": "马上",
+     "p": "mǎ shàng",
+     "en": "right away; at once",
+     "de": "sofort",
+     "pt": "na hora; imediatamente"
+    },
+    {
+     "w": "试",
+     "p": "shì",
+     "en": "to try",
+     "de": "versuchen",
+     "pt": "tentar"
+    },
+    {
+     "w": "热巧克力",
+     "p": "rè qiǎo kè lì",
+     "en": "hot chocolate",
+     "de": "die heiße Schokolade",
+     "pt": "o chocolate quente"
+    }
+   ],
+   "grammar": "Verb + 过 talks about experience: something has (or has not) happened at some time in the past. The negative is 没（有）+ verb + 过: 王明以前没有滑过冰 'Wang Ming had never ice-skated before'. Note the order: 过 comes right after the verb (滑), before the object (冰).",
+   "grammar_de": "Verb + 过 drückt eine Erfahrung aus: Etwas ist irgendwann in der Vergangenheit (nicht) passiert. Die Verneinung ist 没（有）+ Verb + 过: 王明以前没有滑过冰 „Wang Ming war vorher noch nie Schlittschuh gelaufen“. Achte auf die Reihenfolge: 过 steht direkt nach dem Verb (滑), vor dem Objekt (冰).",
+   "grammar_pt": "Verbo + 过 fala de experiência: algo aconteceu (ou não) em algum momento do passado. A negação é 没（有）+ verbo + 过: 王明以前没有滑过冰 'Wang Ming nunca tinha patinado no gelo antes'. Repare na ordem: 过 vem logo depois do verbo (滑), antes do objeto (冰).",
+   "questions": [
+    "王明以前滑过冰吗？",
+    "小女孩摔倒以后做了什么？",
+    "滑完冰，他们去做什么了？"
+   ],
+   "sources": []
+  }
+ ]
+}
