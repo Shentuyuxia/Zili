@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-19",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "zh",
+   "level": "HSK3",
+   "kind": "dialogue",
+   "section": "文化与节日",
+   "title": "红白汤圆",
+   "title_en": "Red and white tangyuan",
+   "title_de": "Rote und weiße Tangyuan",
+   "title_pt": "Tangyuan vermelhos e brancos",
+   "dek": "冬至快到了，阿杰请英国朋友Emily来台北的家里一起搓汤圆。",
+   "paragraphs": [
+    "阿杰：Emily，快进来！外面冷吧？我妈妈正在厨房里搓汤圆呢。",
+    "Emily：搓汤圆？汤圆是什么？",
+    "阿杰：就是用糯米粉做的小圆球。下个星期就是冬至了，在台湾，很多人冬至那天要吃汤圆。",
+    "Emily：冬至我听说过，是一年里白天最短的一天，对吧？",
+    "阿杰：对。冬至以后，白天会一天比一天长。来，你也试试：拿一小块面团，放在手心里，这样搓一搓。",
+    "Emily：哎呀，我搓的不圆，有点儿像鸡蛋。",
+    "阿杰：没关系，第一次都这样。你看，这些红的面团里加了一点儿红色，红的白的放在一起，看着很热闹。",
+    "Emily：为什么一定要做成圆的？",
+    "阿杰：“圆”让人想到“团圆”，就是一家人在一起。所以大家都喜欢圆圆的东西。",
+    "Emily：真有意思。北方人也吃汤圆吗？",
+    "阿杰：北方很多地方冬至吃饺子。还有一个说法：吃了汤圆，就大了一岁。",
+    "Emily：那我少吃几个！我还不想变老。",
+    "阿杰：哈哈，别担心，这只是一个说法。汤圆煮好了，快尝尝！",
+    "Emily：甜甜的，热热的，比我想的好吃多了！明年冬至我还要来。"
+   ],
+   "paragraphs_en": [
+    "A-Jie: Emily, come in quickly! It's cold outside, isn't it? My mum is in the kitchen rolling tangyuan right now.",
+    "Emily: Rolling tangyuan? What are tangyuan?",
+    "A-Jie: They're little round balls made of glutinous rice flour. Next week is the winter solstice, and in Taiwan lots of people eat tangyuan on that day.",
+    "Emily: I've heard of the winter solstice — it's the day with the shortest daylight of the year, right?",
+    "A-Jie: Right. After the solstice the days get longer day by day. Come on, you try too: take a small piece of dough, put it in your palm and roll it like this.",
+    "Emily: Oh dear, mine isn't round — it looks a bit like an egg.",
+    "A-Jie: Never mind, everyone's are like that the first time. Look, a little red colouring went into these red pieces of dough. Red and white together look really cheerful.",
+    "Emily: Why do they have to be round?",
+    "A-Jie: “Round” (yuan) makes people think of “tuanyuan” — the whole family being together. That's why everyone likes round things.",
+    "Emily: How interesting. Do people in the north eat tangyuan too?",
+    "A-Jie: In many places in the north people eat dumplings at the winter solstice. There's also a saying: once you've eaten tangyuan, you're a year older.",
+    "Emily: Then I'll eat fewer! I don't want to get old yet.",
+    "A-Jie: Haha, don't worry, it's only a saying. The tangyuan are cooked — have a taste, quick!",
+    "Emily: Sweet and warm — much tastier than I thought! I'm coming again at next year's solstice."
+   ],
+   "paragraphs_de": [
+    "A-Jie: Emily, komm schnell rein! Draußen ist es kalt, oder? Meine Mutter rollt gerade in der Küche Tangyuan.",
+    "Emily: Tangyuan rollen? Was sind Tangyuan?",
+    "A-Jie: Das sind kleine runde Kugeln aus Klebreismehl. Nächste Woche ist Wintersonnenwende, und in Taiwan essen viele Leute an diesem Tag Tangyuan.",
+    "Emily: Von der Wintersonnenwende habe ich schon gehört – das ist der Tag mit dem kürzesten Tageslicht im Jahr, oder?",
+    "A-Jie: Genau. Nach der Wintersonnenwende werden die Tage von Tag zu Tag länger. Komm, versuch du es auch: Nimm ein kleines Stück Teig, leg es in die Handfläche und roll es so.",
+    "Emily: Oje, meins ist nicht rund, es sieht ein bisschen aus wie ein Ei.",
+    "A-Jie: Macht nichts, beim ersten Mal ist das bei allen so. Schau, in diesen roten Teig kam ein bisschen rote Farbe. Rot und Weiß zusammen sieht richtig fröhlich aus.",
+    "Emily: Warum müssen sie unbedingt rund sein?",
+    "A-Jie: „Rund“ (yuan) lässt an „tuanyuan“ denken – dass die ganze Familie zusammen ist. Deshalb mögen alle runde Sachen.",
+    "Emily: Wie interessant. Essen die Leute im Norden auch Tangyuan?",
+    "A-Jie: An vielen Orten im Norden isst man zur Wintersonnenwende Jiaozi. Es gibt auch eine Redensart: Wer Tangyuan gegessen hat, ist ein Jahr älter.",
+    "Emily: Dann esse ich weniger! Ich will noch nicht alt werden.",
+    "A-Jie: Haha, keine Sorge, das ist nur eine Redensart. Die Tangyuan sind fertig – probier schnell!",
+    "Emily: Süß und warm – viel leckerer, als ich dachte! Zur nächsten Wintersonnenwende komme ich wieder."
+   ],
+   "paragraphs_pt": [
+    "A-Jie: Emily, entra logo! Tá frio lá fora, né? Minha mãe está na cozinha enrolando tangyuan agora.",
+    "Emily: Enrolando tangyuan? O que é tangyuan?",
+    "A-Jie: São bolinhas redondas feitas de farinha de arroz glutinoso. Semana que vem é o solstício de inverno, e em Taiwan muita gente come tangyuan nesse dia.",
+    "Emily: Já ouvi falar do solstício de inverno: é o dia com menos horas de luz do ano, né?",
+    "A-Jie: Isso. Depois do solstício, os dias vão ficando mais longos a cada dia. Vem, tenta você também: pega um pedacinho de massa, coloca na palma da mão e enrola assim.",
+    "Emily: Ai, a minha não ficou redonda, parece um pouco um ovo.",
+    "A-Jie: Não tem problema, na primeira vez é assim com todo mundo. Olha, nessa massa vermelha colocaram um pouco de corante vermelho. Vermelho e branco juntos fica bem alegre.",
+    "Emily: Por que elas precisam ser redondas?",
+    "A-Jie: “Redondo” (yuan) faz pensar em “tuanyuan”, que é a família toda reunida. Por isso todo mundo gosta de coisas redondas.",
+    "Emily: Que interessante. O pessoal do norte também come tangyuan?",
+    "A-Jie: Em muitos lugares do norte, no solstício de inverno se come jiaozi, os pasteizinhos cozidos. Também tem um ditado: comeu tangyuan, ficou um ano mais velho.",
+    "Emily: Então vou comer menos! Ainda não quero ficar velha.",
+    "A-Jie: Haha, não se preocupa, é só um ditado. Os tangyuan estão prontos, prova logo!",
+    "Emily: Docinho e quentinho, muito mais gostoso do que eu imaginava! No solstício do ano que vem eu volto."
+   ],
+   "glossary": [
+    {
+     "w": "冬至",
+     "p": "dōng zhì",
+     "en": "winter solstice (solar term)",
+     "de": "die Wintersonnenwende",
+     "pt": "o solstício de inverno"
+    },
+    {
+     "w": "汤圆",
+     "p": "tāng yuán",
+     "en": "tangyuan, sweet glutinous rice balls",
+     "de": "die Tangyuan (Klebreisbällchen)",
+     "pt": "o tangyuan (bolinha de arroz glutinoso)"
+    },
+    {
+     "w": "搓",
+     "p": "cuō",
+     "en": "to roll (between the hands)",
+     "de": "(zwischen den Händen) rollen",
+     "pt": "enrolar (entre as mãos)"
+    },
+    {
+     "w": "糯米",
+     "p": "nuò mǐ",
+     "en": "glutinous rice, sticky rice",
+     "de": "der Klebreis",
+     "pt": "o arroz glutinoso"
+    },
+    {
+     "w": "面团",
+     "p": "miàn tuán",
+     "en": "dough",
+     "de": "der Teig",
+     "pt": "a massa"
+    },
+    {
+     "w": "手心",
+     "p": "shǒu xīn",
+     "en": "palm of the hand",
+     "de": "die Handfläche",
+     "pt": "a palma da mão"
+    },
+    {
+     "w": "一天比一天",
+     "p": "yì tiān bǐ yì tiān",
+     "en": "day by day; more and more each day",
+     "de": "von Tag zu Tag",
+     "pt": "a cada dia (mais)"
+    },
+    {
+     "w": "热闹",
+     "p": "rè nao",
+     "en": "lively; festive, cheerful",
+     "de": "lebhaft; festlich",
+     "pt": "animado; festivo"
+    },
+    {
+     "w": "团圆",
+     "p": "tuán yuán",
+     "en": "(of a family) to be reunited, be together",
+     "de": "(Familie) wieder vereint sein",
+     "pt": "reunir-se (a família)"
+    },
+    {
+     "w": "饺子",
+     "p": "jiǎo zi",
+     "en": "jiaozi, Chinese dumplings",
+     "de": "die Jiaozi (Teigtaschen)",
+     "pt": "o jiaozi (pastelzinho chinês cozido)"
+    },
+    {
+     "w": "说法",
+     "p": "shuō fa",
+     "en": "saying; way of putting it",
+     "de": "die Redensart; die Sichtweise",
+     "pt": "o ditado; a maneira de dizer"
+    },
+    {
+     "w": "尝",
+     "p": "cháng",
+     "en": "to taste, try (food)",
+     "de": "probieren, kosten",
+     "pt": "provar (comida)"
+    }
+   ],
+   "grammar": "一天比一天 + adjective means 'more and more … day by day': 白天会一天比一天长 'the days will get longer day by day'. It shows a steady change, so don't add 很 before the adjective. You can swap in other time words: 一年比一年 'year by year'.",
+   "grammar_de": "一天比一天 + Adjektiv bedeutet „von Tag zu Tag …er“: 白天会一天比一天长 „die Tage werden von Tag zu Tag länger“. Es zeigt eine stetige Veränderung, deshalb steht kein 很 vor dem Adjektiv. Man kann andere Zeitwörter einsetzen: 一年比一年 „von Jahr zu Jahr“.",
+   "grammar_pt": "一天比一天 + adjetivo significa “cada dia mais …”: 白天会一天比一天长 “os dias vão ficar mais longos a cada dia”. Mostra uma mudança contínua, por isso não se coloca 很 antes do adjetivo. Dá para trocar a palavra de tempo: 一年比一年 “a cada ano mais”.",
+   "questions": [
+    "在台湾，很多人冬至那天吃什么？",
+    "为什么大家喜欢圆圆的东西？",
+    "Emily为什么说“那我少吃几个”？"
+   ],
+   "sources": []
+  }
+ ]
+}

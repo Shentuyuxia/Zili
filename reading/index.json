@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-18T03:38:08Z",
+ "updated": "2026-12-19T03:38:33Z",
  "days": [
+  {
+   "date": "2026-12-19",
+   "items": [
+    {
+     "i": 0,
+     "lang": "zh",
+     "title": "红白汤圆",
+     "kind": "dialogue",
+     "level": "HSK3"
+    }
+   ]
+  },
   {
    "date": "2026-12-18",
    "items": [
