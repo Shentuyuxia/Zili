@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-21",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "zh",
+   "level": "HSK5",
+   "kind": "story",
+   "section": "城市生活",
+   "title": "慢慢走的叮叮车",
+   "title_en": "The tram that takes its time",
+   "title_de": "Die Straßenbahn, die sich Zeit lässt",
+   "title_pt": "O bonde que não tem pressa",
+   "dek": "在香港，最慢的交通工具，也许能让你看到最多的风景。",
+   "paragraphs": [
+    "卢卡斯来香港工作已经三个月了。在圣保罗的时候，他每天开车上班，堵车是家常便饭；到了香港，他发现地铁又快又准时，便每天跟着人群在站台上快步走，上车、下车、换线，一气呵成。他常开玩笑说，这座城市的节奏和他的心跳一样快。",
+    "一个星期五傍晚，同事阿珍看他一脸疲惫，就笑着说：“今天别坐地铁了，试试叮叮车吧。”卢卡斯愣了一下：“叮叮车是什么？”阿珍解释说，那是香港岛上的有轨电车，开车前司机会踩响车铃，发出“叮叮”的声音，所以大家都这么叫它。它从一九零四年开始在街上跑，到现在已经一百多年了。",
+    "他们在中环上了车。电车是双层的，车身又窄又高，阿珍拉着他直接爬上二楼，坐在最前面的位子。车开得不慌不忙，有时候好像比旁边快走的人还慢。卢卡斯一开始有点着急，心想：这样走到铜锣湾，得花多长时间啊？",
+    "可是没过多久，他就顾不上看表了。窗外的街道川流不息，红色的小巴、亮着灯的招牌、楼上晾着的衣服，一样一样从眼前经过，近得好像伸手就能摸到。在地铁里，他只能看到隧道的墙和手机屏幕；在这里，整座城市像一部慢慢播放的电影。",
+    "下车的时候，卢卡斯学着别人从前门走，在门口拍了一下八达通。阿珍告诉他，叮叮车是后门上、前门下，下车时才付钱，而且不管坐多远，价钱都一样。“怪不得这么多人喜欢它，”卢卡斯说，“又便宜，又能看风景。”",
+    "那天晚上回家的路上，他想起刚来香港时，自己总是走马观花，只记得每个地铁站的名字，却说不出街上有什么。他恍然大悟：在一座跑得很快的城市里，偶尔慢下来，也许正是认识它最好的办法。从那以后，每到星期五，他都会特意坐叮叮车回家。"
+   ],
+   "paragraphs_en": [
+    "Lucas had been working in Hong Kong for three months. Back in São Paulo he drove to work every day, and traffic jams were an everyday affair; in Hong Kong he found the metro fast and punctual, so every day he followed the crowd, walking briskly along the platforms – getting on, getting off, changing lines, all in one smooth go. He often joked that the city's rhythm was as fast as his heartbeat.",
+    "One Friday evening his colleague Ah Chun saw how tired he looked and said with a smile, “Skip the metro today. Try the ding-ding.” Lucas paused for a moment: “What's a ding-ding?” Ah Chun explained that it was the tram on Hong Kong Island; before it moves off, the driver rings the bell, which goes “ding ding”, so that is what everyone calls it. It has been running through the streets since 1904 – more than a hundred years now.",
+    "They got on in Central. The tram was a double-decker, narrow and tall, and Ah Chun pulled him straight up to the upper deck, to the seats at the very front. The tram moved along unhurriedly, sometimes seemingly slower than the people walking briskly beside it. At first Lucas was a little impatient and thought: at this pace, how long will it take to get to Causeway Bay?",
+    "But before long he was too absorbed to look at his watch. Outside the window the streets flowed on without pause – red minibuses, glowing signboards, laundry hanging out to dry upstairs – passing before his eyes one after another, so close it seemed he could reach out and touch them. In the metro he could only see tunnel walls and his phone screen; here the whole city was like a film playing in slow motion.",
+    "When they got off, Lucas copied the others and left by the front door, tapping his Octopus card at the exit. Ah Chun told him that on the ding-ding you get on at the back and off at the front, you pay only when you get off, and the fare is the same no matter how far you ride. “No wonder so many people love it,” Lucas said. “It's cheap, and you get the view.”",
+    "On his way home that night he remembered how, when he first came to Hong Kong, he had only ever skimmed the surface: he knew the names of all the metro stations but couldn't say what was on the streets. Suddenly it dawned on him: in a city that runs this fast, slowing down now and then may be the best way to get to know it. From then on, every Friday, he made a point of taking the ding-ding home."
+   ],
+   "paragraphs_de": [
+    "Lucas arbeitete schon seit drei Monaten in Hongkong. In São Paulo war er jeden Tag mit dem Auto zur Arbeit gefahren, und Staus gehörten zum Alltag; in Hongkong merkte er, dass die U-Bahn schnell und pünktlich ist, also lief er jeden Tag mit der Menge zügig über die Bahnsteige – einsteigen, aussteigen, umsteigen, alles in einem Zug. Er scherzte oft, der Rhythmus dieser Stadt sei so schnell wie sein Herzschlag.",
+    "Eines Freitagabends sah seine Kollegin Ah Chun, wie erschöpft er aussah, und sagte lächelnd: „Nimm heute nicht die U-Bahn. Probier mal die Ding-Ding.“ Lucas stutzte: „Was ist eine Ding-Ding?“ Ah Chun erklärte, das sei die Straßenbahn auf Hong Kong Island; bevor sie losfährt, lässt der Fahrer die Glocke „ding ding“ läuten, deshalb nennen sie alle so. Sie fährt seit 1904 durch die Straßen – inzwischen seit über hundert Jahren.",
+    "In Central stiegen sie ein. Die Straßenbahn war doppelstöckig, schmal und hoch, und Ah Chun zog ihn direkt ins Oberdeck, auf die vordersten Plätze. Die Bahn fuhr ganz gemächlich, manchmal schien sie sogar langsamer zu sein als die Leute, die daneben zügig gingen. Zuerst war Lucas etwas ungeduldig und dachte: Wie lange braucht man denn so bis Causeway Bay?",
+    "Doch schon bald kam er gar nicht mehr dazu, auf die Uhr zu sehen. Draußen flossen die Straßen ohne Pause vorbei – rote Kleinbusse, leuchtende Schilder, Wäsche, die oben an den Häusern trocknete – eins nach dem anderen zog vor seinen Augen vorüber, so nah, als könnte er die Hand ausstrecken und es berühren. In der U-Bahn sah er nur Tunnelwände und seinen Handybildschirm; hier war die ganze Stadt wie ein Film in Zeitlupe.",
+    "Beim Aussteigen machte Lucas es wie die anderen, ging vorne hinaus und hielt an der Tür kurz seine Octopus-Karte ans Lesegerät. Ah Chun erzählte ihm, dass man bei der Ding-Ding hinten ein- und vorne aussteigt, erst beim Aussteigen bezahlt und dass der Preis gleich ist, egal wie weit man fährt. „Kein Wunder, dass so viele sie mögen“, sagte Lucas. „Sie ist günstig, und man hat die Aussicht dazu.“",
+    "Auf dem Heimweg an diesem Abend dachte er daran, wie er in seiner ersten Zeit in Hongkong alles nur flüchtig gesehen hatte: Er kannte die Namen aller U-Bahn-Stationen, konnte aber nicht sagen, was es auf den Straßen gab. Plötzlich wurde ihm klar: In einer Stadt, die so schnell läuft, ist es vielleicht der beste Weg, sie kennenzulernen, ab und zu langsamer zu werden. Von da an nahm er jeden Freitag ganz bewusst die Ding-Ding nach Hause."
+   ],
+   "paragraphs_pt": [
+    "Lucas já trabalhava em Hong Kong havia três meses. Em São Paulo, ele ia de carro para o trabalho todos os dias, e engarrafamento era coisa de rotina; em Hong Kong, descobriu que o metrô era rápido e pontual, então todo dia seguia a multidão, andando depressa pelas plataformas – subir, descer, trocar de linha, tudo de uma vez só. Ele vivia brincando que o ritmo da cidade era tão rápido quanto as batidas do seu coração.",
+    "Numa sexta-feira no fim da tarde, a colega Ah Chun viu como ele parecia cansado e disse sorrindo: “Hoje esquece o metrô. Experimenta o ding-ding.” Lucas ficou surpreso por um instante: “O que é ding-ding?” Ah Chun explicou que era o bonde da Ilha de Hong Kong; antes de partir, o motorista toca a campainha, que faz “ding ding”, e por isso todo mundo o chama assim. Ele circula pelas ruas desde 1904 – já são mais de cem anos.",
+    "Eles embarcaram em Central. O bonde era de dois andares, estreito e alto, e Ah Chun o puxou direto para o andar de cima, para os lugares bem da frente. O bonde andava sem pressa nenhuma, às vezes parecia mais lento do que as pessoas que caminhavam rápido ao lado. No começo Lucas ficou um pouco impaciente e pensou: desse jeito, quanto tempo vai levar até Causeway Bay?",
+    "Mas logo ele nem se lembrou mais de olhar o relógio. Lá fora, as ruas fluíam sem parar – micro-ônibus vermelhos, letreiros acesos, roupas secando nas janelas lá em cima – passando diante dos seus olhos uma depois da outra, tão perto que parecia dar para esticar a mão e tocar. No metrô, ele só via as paredes do túnel e a tela do celular; ali, a cidade inteira era como um filme em câmera lenta.",
+    "Na hora de descer, Lucas fez como os outros: saiu pela porta da frente e encostou o cartão Octopus na saída. Ah Chun contou que no ding-ding se entra por trás e se sai pela frente, só se paga ao descer, e o preço é o mesmo, não importa a distância. “Não é à toa que tanta gente gosta dele”, disse Lucas. “É barato e ainda tem vista.”",
+    "Naquela noite, a caminho de casa, ele lembrou que, quando chegou a Hong Kong, só via tudo por cima: sabia o nome de todas as estações de metrô, mas não sabia dizer o que havia nas ruas. De repente, a ficha caiu: numa cidade que corre tanto, desacelerar de vez em quando talvez seja a melhor maneira de conhecê-la. Desde então, toda sexta-feira, ele faz questão de voltar para casa de ding-ding."
+   ],
+   "glossary": [
+    {
+     "w": "家常便饭",
+     "p": "jiā cháng biàn fàn",
+     "en": "(idiom) an everyday occurrence; lit. 'simple home meal'",
+     "de": "(Chengyu) etwas ganz Alltägliches; wörtl. ‚einfaches Essen zu Hause‘",
+     "pt": "(expressão idiomática) coisa de rotina; lit. 'comida caseira simples'"
+    },
+    {
+     "w": "一气呵成",
+     "p": "yī qì hē chéng",
+     "en": "(idiom) done in one smooth go, without a break",
+     "de": "(Chengyu) in einem Zug, ohne Unterbrechung",
+     "pt": "(expressão idiomática) feito de uma vez só, sem parar"
+    },
+    {
+     "w": "疲惫",
+     "p": "pí bèi",
+     "en": "exhausted; worn out",
+     "de": "erschöpft; müde",
+     "pt": "exausto; cansado"
+    },
+    {
+     "w": "有轨电车",
+     "p": "yǒu guǐ diàn chē",
+     "en": "tram; streetcar",
+     "de": "die Straßenbahn",
+     "pt": "o bonde"
+    },
+    {
+     "w": "不慌不忙",
+     "p": "bù huāng bù máng",
+     "en": "(idiom) unhurried; calm and leisurely",
+     "de": "(Chengyu) gemächlich; ohne Hast",
+     "pt": "(expressão idiomática) sem pressa; com calma"
+    },
+    {
+     "w": "顾不上",
+     "p": "gù bu shàng",
+     "en": "to be too busy/absorbed to (do sth)",
+     "de": "nicht dazu kommen, (etw.) zu tun",
+     "pt": "não ter tempo/cabeça para (fazer algo)"
+    },
+    {
+     "w": "川流不息",
+     "p": "chuān liú bù xī",
+     "en": "(idiom) flowing on without end, like a river",
+     "de": "(Chengyu) ununterbrochen fließend, wie ein Fluss",
+     "pt": "(expressão idiomática) fluindo sem parar, como um rio"
+    },
+    {
+     "w": "招牌",
+     "p": "zhāo pai",
+     "en": "shop sign; signboard",
+     "de": "das Ladenschild",
+     "pt": "o letreiro; a placa"
+    },
+    {
+     "w": "晾",
+     "p": "liàng",
+     "en": "to hang out to dry",
+     "de": "zum Trocknen aufhängen",
+     "pt": "pendurar para secar"
+    },
+    {
+     "w": "怪不得",
+     "p": "guài bu de",
+     "en": "no wonder",
+     "de": "kein Wunder",
+     "pt": "não é à toa; não admira"
+    },
+    {
+     "w": "走马观花",
+     "p": "zǒu mǎ guān huā",
+     "en": "(idiom) to look at things superficially; lit. 'view flowers from a galloping horse'",
+     "de": "(Chengyu) nur oberflächlich betrachten; wörtl. ‚Blumen vom galoppierenden Pferd aus ansehen‘",
+     "pt": "(expressão idiomática) ver tudo por cima; lit. 'olhar flores do alto de um cavalo a galope'"
+    },
+    {
+     "w": "恍然大悟",
+     "p": "huǎng rán dà wù",
+     "en": "(idiom) to suddenly understand; it dawns on sb",
+     "de": "(Chengyu) plötzlich begreifen; jmdm. geht ein Licht auf",
+     "pt": "(expressão idiomática) entender de repente; cair a ficha"
+    }
+   ],
+   "grammar": "顾不上 + verb means 'to be too busy or too absorbed to do something': 他就顾不上看表了 'he no longer had a mind to look at his watch'. It implies something else takes all your attention. The positive form 顾得上 ('to find time for') is mostly used in questions: 你顾得上吃饭吗？",
+   "grammar_de": "顾不上 + Verb bedeutet ‚zu beschäftigt oder zu vertieft sein, um etwas zu tun‘: 他就顾不上看表了 ‚er kam gar nicht mehr dazu, auf die Uhr zu sehen‘. Es zeigt, dass etwas anderes die ganze Aufmerksamkeit beansprucht. Die positive Form 顾得上 (‚Zeit finden für‘) steht meist in Fragen: 你顾得上吃饭吗？",
+   "grammar_pt": "顾不上 + verbo significa 'estar ocupado ou envolvido demais para fazer algo': 他就顾不上看表了 'ele nem se lembrou mais de olhar o relógio'. Indica que outra coisa ocupa toda a atenção. A forma positiva 顾得上 ('ter tempo para') aparece sobretudo em perguntas: 你顾得上吃饭吗？",
+   "questions": [
+    "为什么大家把香港的有轨电车叫做“叮叮车”？",
+    "坐叮叮车的时候，在哪儿上车、在哪儿下车、什么时候付钱？",
+    "坐过叮叮车以后，卢卡斯对这座城市有了什么新的想法？"
+   ],
+   "sources": []
+  }
+ ]
+}
