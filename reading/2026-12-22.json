@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-22",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "zh",
+   "level": "HSK1",
+   "kind": "feature",
+   "section": "饮食",
+   "title": "十二月的小饼干",
+   "title_en": "Little cookies in December",
+   "title_de": "Kleine Plätzchen im Dezember",
+   "title_pt": "Biscoitinhos de dezembro",
+   "paragraphs": [
+    "今天是十二月二十二号，星期二。安娜是德国人，她的家在柏林。",
+    "十二月，很多德国人在家做小饼干。安娜和妈妈也做。",
+    "她们做了很多饼干：有星星，有小猫，也有小树。",
+    "饼干很好吃。安娜喜欢吃饼干，也喜欢喝热茶。",
+    "明天，她想给朋友们一些饼干。",
+    "你呢？你们那儿十二月吃什么？"
+   ],
+   "paragraphs_en": [
+    "Today is the twenty-second of December, a Tuesday. Anna is German, and her home is in Berlin.",
+    "In December, many people in Germany make little cookies at home. Anna and her mum make them too.",
+    "They made lots of cookies: there are stars, there are little cats, and there are also little trees.",
+    "The cookies are delicious. Anna likes eating cookies, and she also likes drinking hot tea.",
+    "Tomorrow she wants to give some cookies to her friends.",
+    "And you? What do people eat in December where you live?"
+   ],
+   "paragraphs_de": [
+    "Heute ist der zweiundzwanzigste Dezember, ein Dienstag. Anna ist Deutsche, ihr Zuhause ist in Berlin.",
+    "Im Dezember backen viele Menschen in Deutschland zu Hause kleine Plätzchen. Anna und ihre Mama backen auch welche.",
+    "Sie haben viele Plätzchen gebacken: Es gibt Sterne, es gibt kleine Katzen, und es gibt auch kleine Bäume.",
+    "Die Plätzchen sind lecker. Anna isst gern Plätzchen und trinkt auch gern heißen Tee.",
+    "Morgen möchte sie ihren Freunden ein paar Plätzchen schenken.",
+    "Und du? Was isst man im Dezember bei dir?"
+   ],
+   "paragraphs_pt": [
+    "Hoje é dia vinte e dois de dezembro, uma terça-feira. A Anna é alemã, e a casa dela fica em Berlim.",
+    "Em dezembro, muita gente na Alemanha faz biscoitinhos em casa. A Anna e a mãe também fazem.",
+    "Elas fizeram muitos biscoitos: tem estrelas, tem gatinhos e também tem arvorezinhas.",
+    "Os biscoitos são uma delícia. A Anna gosta de comer biscoitos e também gosta de tomar chá quente.",
+    "Amanhã ela quer dar alguns biscoitos para os amigos.",
+    "E você? O que se come em dezembro aí onde você mora?"
+   ],
+   "glossary": [
+    {
+     "w": "德国",
+     "p": "dé guó",
+     "en": "Germany",
+     "de": "Deutschland",
+     "pt": "a Alemanha"
+    },
+    {
+     "w": "柏林",
+     "p": "bó lín",
+     "en": "Berlin",
+     "de": "Berlin",
+     "pt": "Berlim"
+    },
+    {
+     "w": "饼干",
+     "p": "bǐng gān",
+     "en": "cookie; biscuit",
+     "de": "der Keks; das Plätzchen",
+     "pt": "o biscoito; a bolacha"
+    },
+    {
+     "w": "星星",
+     "p": "xīng xing",
+     "en": "star",
+     "de": "der Stern",
+     "pt": "a estrela"
+    },
+    {
+     "w": "树",
+     "p": "shù",
+     "en": "tree",
+     "de": "der Baum",
+     "pt": "a árvore"
+    },
+    {
+     "w": "给",
+     "p": "gěi",
+     "en": "to give; for",
+     "de": "geben; für",
+     "pt": "dar; para"
+    },
+    {
+     "w": "一些",
+     "p": "yì xiē",
+     "en": "some; a few",
+     "de": "einige; ein paar",
+     "pt": "alguns, algumas"
+    },
+    {
+     "w": "那儿",
+     "p": "nà r",
+     "en": "there; (at) your place",
+     "de": "dort; bei euch",
+     "pt": "lá; aí onde você mora"
+    }
+   ],
+   "grammar": "有 A，有 B，也有 C lists what there is: 有星星，有小猫，也有小树 'there are stars, there are little cats, and there are also little trees'. 也 'also' goes before the last 有 to round off the list.",
+   "grammar_de": "有 A，有 B，也有 C zählt auf, was es gibt: 有星星，有小猫，也有小树 „es gibt Sterne, es gibt kleine Katzen, und es gibt auch kleine Bäume“. 也 „auch“ steht vor dem letzten 有 und schließt die Aufzählung ab.",
+   "grammar_pt": "有 A，有 B，也有 C enumera o que há: 有星星，有小猫，也有小树 'tem estrelas, tem gatinhos e também tem arvorezinhas'. 也 'também' vem antes do último 有 e fecha a lista.",
+   "questions": [
+    "安娜的家在哪儿？",
+    "安娜和谁做饼干？",
+    "明天安娜想做什么？"
+   ],
+   "sources": []
+  }
+ ]
+}
