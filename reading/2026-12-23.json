@@ -1,0 +1,131 @@
+{
+ "date": "2026-12-23",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "zh",
+   "level": "HSK2",
+   "kind": "dialogue",
+   "section": "网络用语",
+   "title": "去乌节路打卡",
+   "title_en": "“Checking in” on Orchard Road",
+   "title_de": "„Einchecken“ in der Orchard Road",
+   "title_pt": "“Check-in” na Orchard Road",
+   "paragraphs": [
+    "小月：Lucas，今天晚上我们去乌节路打卡吧！",
+    "Lucas：打卡？今天不上班啊。",
+    "小月：哈哈，不是上班的打卡。在网上，“打卡”就是去一个有名的地方，拍照片，再发到网上。",
+    "Lucas：我明白了！那里有什么？",
+    "小月：十二月的乌节路有很多圣诞灯，非常漂亮。很多人都去那儿拍照。",
+    "Lucas：太好了！我也想拍几张，发给巴西的家人看。",
+    "小月：拍完照，我们再去一家网红店喝奶茶。",
+    "Lucas：“网红店”是什么？",
+    "小月：网红店就是在网上很红、很多人知道的店。但是人很多，可能要等半个小时。",
+    "Lucas：没关系。因为新加坡的冬天不冷，所以在外面等一会儿也很舒服。"
+   ],
+   "paragraphs_en": [
+    "Xiaoyue: Lucas, let's go and “check in” on Orchard Road tonight!",
+    "Lucas: Check in? We're not working today.",
+    "Xiaoyue: Haha, not the clocking-in-at-work kind. Online, “dǎkǎ” means going to a famous place, taking photos and then posting them online.",
+    "Lucas: I get it! What's there?",
+    "Xiaoyue: In December Orchard Road has lots of Christmas lights — it's really beautiful. Lots of people go there to take photos.",
+    "Lucas: Great! I want to take a few too and send them to my family in Brazil.",
+    "Xiaoyue: After the photos, let's go to an internet-famous shop for bubble tea.",
+    "Lucas: What's an “internet-famous shop”?",
+    "Xiaoyue: An internet-famous shop is a shop that's really popular online and that lots of people know. But it's very crowded — we might have to wait half an hour.",
+    "Lucas: No problem. Winter in Singapore isn't cold, so waiting outside for a while is actually nice."
+   ],
+   "paragraphs_de": [
+    "Xiaoyue: Lucas, lass uns heute Abend zum „Einchecken“ in die Orchard Road gehen!",
+    "Lucas: Einchecken? Wir arbeiten heute doch nicht.",
+    "Xiaoyue: Haha, nicht das Einstempeln bei der Arbeit. Im Internet heißt „dǎkǎ“: an einen bekannten Ort gehen, Fotos machen und sie dann online posten.",
+    "Lucas: Verstehe! Was gibt es dort?",
+    "Xiaoyue: Im Dezember hat die Orchard Road ganz viele Weihnachtslichter, es ist wunderschön. Viele Leute gehen dorthin, um Fotos zu machen.",
+    "Lucas: Super! Ich will auch ein paar machen und sie meiner Familie in Brasilien schicken.",
+    "Xiaoyue: Nach den Fotos gehen wir noch in einen Internet-Hype-Laden und trinken Bubble Tea.",
+    "Lucas: Was ist ein „Internet-Hype-Laden“?",
+    "Xiaoyue: Ein Internet-Hype-Laden ist ein Laden, der im Netz total angesagt ist und den viele Leute kennen. Aber da ist viel los, vielleicht müssen wir eine halbe Stunde warten.",
+    "Lucas: Kein Problem. Der Winter in Singapur ist nicht kalt, deshalb ist es sogar angenehm, eine Weile draußen zu warten."
+   ],
+   "paragraphs_pt": [
+    "Xiaoyue: Lucas, vamos “fazer check-in” na Orchard Road hoje à noite!",
+    "Lucas: Check-in? Hoje a gente não trabalha.",
+    "Xiaoyue: Haha, não é o ponto do trabalho. Na internet, “dǎkǎ” é ir a um lugar famoso, tirar fotos e depois postar na internet.",
+    "Lucas: Entendi! O que tem lá?",
+    "Xiaoyue: Em dezembro a Orchard Road tem muitas luzes de Natal, e fica lindo. Muita gente vai lá tirar fotos.",
+    "Lucas: Que ótimo! Eu também quero tirar algumas e mandar para a minha família no Brasil.",
+    "Xiaoyue: Depois das fotos, vamos a uma loja famosa da internet tomar chá de bolhas.",
+    "Lucas: O que é uma “loja famosa da internet”?",
+    "Xiaoyue: Loja famosa da internet é uma loja que bombou na internet e que muita gente conhece. Mas tem muita gente, talvez a gente tenha que esperar meia hora.",
+    "Lucas: Tudo bem. Como o inverno em Singapura não é frio, esperar um pouco lá fora é até gostoso."
+   ],
+   "glossary": [
+    {
+     "w": "打卡",
+     "p": "dǎ kǎ",
+     "en": "to clock in; (online) to visit a popular spot and post photos",
+     "de": "einstempeln; (online) einen angesagten Ort besuchen und Fotos posten",
+     "pt": "bater o ponto; (na internet) visitar um lugar famoso e postar fotos"
+    },
+    {
+     "w": "有名",
+     "p": "yǒu míng",
+     "en": "famous",
+     "de": "bekannt; berühmt",
+     "pt": "famoso"
+    },
+    {
+     "w": "拍照片",
+     "p": "pāi zhào piàn",
+     "en": "to take photos",
+     "de": "Fotos machen",
+     "pt": "tirar fotos"
+    },
+    {
+     "w": "发",
+     "p": "fā",
+     "en": "to send; to post (online)",
+     "de": "schicken; posten",
+     "pt": "mandar; postar"
+    },
+    {
+     "w": "圣诞灯",
+     "p": "shèng dàn dēng",
+     "en": "Christmas lights",
+     "de": "die Weihnachtsbeleuchtung",
+     "pt": "as luzes de Natal"
+    },
+    {
+     "w": "网红店",
+     "p": "wǎng hóng diàn",
+     "en": "internet-famous shop or café",
+     "de": "der Internet-Hype-Laden",
+     "pt": "a loja famosa da internet"
+    },
+    {
+     "w": "红",
+     "p": "hóng",
+     "en": "red; (colloquial) popular",
+     "de": "rot; (umgangssprachlich) angesagt",
+     "pt": "vermelho; (coloquial) popular, em alta"
+    },
+    {
+     "w": "舒服",
+     "p": "shū fu",
+     "en": "comfortable; pleasant",
+     "de": "angenehm; bequem",
+     "pt": "confortável; agradável"
+    }
+   ],
+   "grammar": "A 就是 B explains what a word means: 'A is (simply) B'. 网红店就是在网上很红的店 'an internet-famous shop is a shop that is popular online'. It is very handy for asking about and explaining new words.",
+   "grammar_de": "A 就是 B erklärt, was ein Wort bedeutet: „A ist (einfach) B“. 网红店就是在网上很红的店 „ein Internet-Hype-Laden ist ein Laden, der im Netz angesagt ist“. Sehr praktisch, um neue Wörter zu erklären.",
+   "grammar_pt": "A 就是 B explica o que uma palavra quer dizer: 'A é (simplesmente) B'. 网红店就是在网上很红的店 'uma loja famosa da internet é uma loja popular na internet'. É muito útil para explicar palavras novas.",
+   "questions": [
+    "在网上，“打卡”是什么意思？",
+    "十二月的乌节路有什么？",
+    "Lucas为什么觉得在外面等也没关系？"
+   ],
+   "sources": []
+  }
+ ]
+}

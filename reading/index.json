@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-22T03:38:15Z",
+ "updated": "2026-12-23T03:38:35Z",
  "days": [
+  {
+   "date": "2026-12-23",
+   "items": [
+    {
+     "i": 0,
+     "lang": "zh",
+     "title": "去乌节路打卡",
+     "kind": "dialogue",
+     "level": "HSK2"
+    }
+   ]
+  },
   {
    "date": "2026-12-22",
    "items": [
