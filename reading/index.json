@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-24T03:38:28Z",
+ "updated": "2026-12-25T03:38:46Z",
  "days": [
+  {
+   "date": "2026-12-25",
+   "items": [
+    {
+     "i": 0,
+     "lang": "zh",
+     "title": "圣诞节下午的桌游",
+     "kind": "dialogue",
+     "level": "HSK4"
+    }
+   ]
+  },
   {
    "date": "2026-12-24",
    "items": [
