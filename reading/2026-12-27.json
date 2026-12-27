@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-27",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "zh",
+   "level": "HSK1",
+   "kind": "story",
+   "section": "自然与生活",
+   "title": "星期天，下雪了",
+   "title_en": "Sunday, and it's snowing",
+   "title_de": "Sonntag, und es schneit",
+   "title_pt": "Domingo, e está nevando",
+   "paragraphs": [
+    "今天是星期天。外面很冷，下雪了。",
+    "小月很高兴。她和妈妈去公园。公园里有很多人，小狗也在雪里跑。",
+    "小月说：“妈妈，我们做一个雪人吧！”妈妈说：“好！”",
+    "雪人有一个大大的头，两只小小的眼睛。小月给雪人一个红帽子。",
+    "下午三点，她们回家了。妈妈做了热茶。小月说：“今天真好！”"
+   ],
+   "paragraphs_en": [
+    "Today is Sunday. It's very cold outside, and it's snowing.",
+    "Xiaoyue is very happy. She and her mum go to the park. There are lots of people in the park, and the dogs are running in the snow too.",
+    "Xiaoyue says, “Mum, let's make a snowman!” Mum says, “OK!”",
+    "The snowman has a big, big head and two small, small eyes. Xiaoyue gives the snowman a red hat.",
+    "At three in the afternoon, they go home. Mum makes hot tea. Xiaoyue says, “Today was really great!”"
+   ],
+   "paragraphs_de": [
+    "Heute ist Sonntag. Draußen ist es sehr kalt, und es schneit.",
+    "Xiaoyue freut sich sehr. Sie geht mit ihrer Mama in den Park. Im Park sind viele Leute, und auch die Hunde rennen im Schnee herum.",
+    "Xiaoyue sagt: „Mama, lass uns einen Schneemann bauen!“ Mama sagt: „Gut!“",
+    "Der Schneemann hat einen großen, großen Kopf und zwei kleine, kleine Augen. Xiaoyue gibt dem Schneemann eine rote Mütze.",
+    "Um drei Uhr nachmittags gehen sie nach Hause. Mama macht heißen Tee. Xiaoyue sagt: „Heute war wirklich schön!“"
+   ],
+   "paragraphs_pt": [
+    "Hoje é domingo. Lá fora está muito frio, e está nevando.",
+    "Xiaoyue está muito feliz. Ela e a mãe vão ao parque. No parque há muita gente, e os cachorros também correm na neve.",
+    "Xiaoyue diz: “Mãe, vamos fazer um boneco de neve!” A mãe diz: “Vamos!”",
+    "O boneco de neve tem uma cabeça bem grande e dois olhos bem pequenos. Xiaoyue dá um gorro vermelho ao boneco de neve.",
+    "Às três da tarde, elas voltam para casa. A mãe faz chá quente. Xiaoyue diz: “Hoje foi muito bom!”"
+   ],
+   "glossary": [
+    {
+     "w": "冷",
+     "p": "lěng",
+     "en": "cold",
+     "de": "kalt",
+     "pt": "frio"
+    },
+    {
+     "w": "下雪",
+     "p": "xià xuě",
+     "en": "to snow",
+     "de": "schneien",
+     "pt": "nevar"
+    },
+    {
+     "w": "公园",
+     "p": "gōng yuán",
+     "en": "park",
+     "de": "der Park",
+     "pt": "o parque"
+    },
+    {
+     "w": "跑",
+     "p": "pǎo",
+     "en": "to run",
+     "de": "rennen; laufen",
+     "pt": "correr"
+    },
+    {
+     "w": "雪人",
+     "p": "xuě rén",
+     "en": "snowman",
+     "de": "der Schneemann",
+     "pt": "o boneco de neve"
+    },
+    {
+     "w": "头",
+     "p": "tóu",
+     "en": "head",
+     "de": "der Kopf",
+     "pt": "a cabeça"
+    },
+    {
+     "w": "眼睛",
+     "p": "yǎn jing",
+     "en": "eye(s)",
+     "de": "das Auge",
+     "pt": "o olho"
+    },
+    {
+     "w": "帽子",
+     "p": "mào zi",
+     "en": "hat; cap",
+     "de": "die Mütze; der Hut",
+     "pt": "o gorro; o chapéu"
+    }
+   ],
+   "grammar": "吧 at the end of a sentence makes a friendly suggestion: 我们做一个雪人吧！'Let's make a snowman!' Without 吧, 我们做一个雪人 just states a fact: 'We make a snowman.'",
+   "grammar_de": "吧 am Satzende macht einen freundlichen Vorschlag: 我们做一个雪人吧！„Lass uns einen Schneemann bauen!“ Ohne 吧 ist 我们做一个雪人 nur eine Feststellung: „Wir bauen einen Schneemann.“",
+   "grammar_pt": "吧 no fim da frase faz uma sugestão simpática: 我们做一个雪人吧！'Vamos fazer um boneco de neve!' Sem 吧, 我们做一个雪人 só afirma um fato: 'Nós fazemos um boneco de neve.'",
+   "questions": [
+    "今天天气怎么样？",
+    "小月和妈妈在公园做什么？",
+    "她们几点回家？"
+   ],
+   "sources": []
+  }
+ ]
+}
