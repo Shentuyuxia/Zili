@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-27T03:38:11Z",
+ "updated": "2026-12-28T03:38:21Z",
  "days": [
+  {
+   "date": "2026-12-28",
+   "items": [
+    {
+     "i": 0,
+     "lang": "zh",
+     "title": "两年中间的日子",
+     "kind": "feature",
+     "level": "HSK2"
+    }
+   ]
+  },
   {
    "date": "2026-12-27",
    "items": [

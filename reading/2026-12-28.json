@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-28",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "zh",
+   "level": "HSK2",
+   "kind": "feature",
+   "section": "城市生活",
+   "title": "两年中间的日子",
+   "title_en": "The days “between the years”",
+   "title_de": "Zwischen den Jahren",
+   "title_pt": "Os dias “entre os anos”",
+   "paragraphs": [
+    "在德国，圣诞节和新年中间的几天有一个特别的名字。德国人叫它“两年中间的日子”。",
+    "这几天，很多人不上班，学校也放假了。城市的路上车很少，早上特别安静。",
+    "但是商店还开门。超市里的人很多，因为大家要买新年晚上吃的东西和喝的饮料。",
+    "小月在汉堡上大学。她说：“我很喜欢这几天。因为不用上课，所以我可以晚一点起床。下午我和朋友去咖啡馆坐坐，晚上在家看电影。”",
+    "你住的城市呢？新年以前，那里也这么安静吗？"
+   ],
+   "paragraphs_en": [
+    "In Germany, the few days between Christmas and New Year have a special name. Germans call them “between the years”.",
+    "During these days, lots of people don't go to work, and the schools are on holiday too. There are very few cars on the city streets, and the mornings are especially quiet.",
+    "But the shops are still open. The supermarkets are full of people, because everyone wants to buy food and drinks for New Year's Eve.",
+    "Xiaoyue is at university in Hamburg. She says: “I really like these days. Because I don't have classes, I can get up a bit later. In the afternoon I go and sit in a café with friends, and in the evening I watch films at home.”",
+    "What about the city you live in? Is it this quiet there before New Year too?"
+   ],
+   "paragraphs_de": [
+    "In Deutschland haben die paar Tage zwischen Weihnachten und Neujahr einen besonderen Namen. Die Deutschen sagen dazu „zwischen den Jahren“.",
+    "In diesen Tagen arbeiten viele Leute nicht, und auch die Schulen haben Ferien. Auf den Straßen der Stadt fahren nur wenige Autos, und morgens ist es besonders ruhig.",
+    "Aber die Geschäfte haben noch geöffnet. In den Supermärkten ist viel los, denn alle wollen Essen und Getränke für Silvester kaufen.",
+    "Xiaoyue studiert in Hamburg. Sie sagt: „Ich mag diese Tage sehr. Weil ich keine Vorlesungen habe, kann ich etwas später aufstehen. Nachmittags sitze ich mit Freunden im Café, und abends schaue ich zu Hause Filme.“",
+    "Und die Stadt, in der du wohnst? Ist es dort vor Neujahr auch so ruhig?"
+   ],
+   "paragraphs_pt": [
+    "Na Alemanha, os poucos dias entre o Natal e o Ano-Novo têm um nome especial. Os alemães os chamam de “entre os anos”.",
+    "Nesses dias, muita gente não trabalha, e as escolas também estão de férias. Há poucos carros nas ruas da cidade, e as manhãs são especialmente tranquilas.",
+    "Mas as lojas continuam abertas. Os supermercados ficam cheios, porque todo mundo quer comprar comida e bebida para a noite de Ano-Novo.",
+    "Xiaoyue faz faculdade em Hamburgo. Ela diz: “Eu gosto muito desses dias. Como não tenho aula, posso acordar um pouco mais tarde. À tarde vou com amigos sentar num café, e à noite vejo filmes em casa.”",
+    "E a cidade onde você mora? Antes do Ano-Novo, lá também fica tão tranquilo assim?"
+   ],
+   "glossary": [
+    {
+     "w": "特别",
+     "p": "tè bié",
+     "en": "special; especially",
+     "de": "besonders; speziell",
+     "pt": "especial; especialmente"
+    },
+    {
+     "w": "中间",
+     "p": "zhōng jiān",
+     "en": "between; middle",
+     "de": "zwischen; die Mitte",
+     "pt": "entre; o meio"
+    },
+    {
+     "w": "放假",
+     "p": "fàng jià",
+     "en": "to be on holiday; to have a break",
+     "de": "Ferien haben; frei haben",
+     "pt": "estar de férias; ter folga"
+    },
+    {
+     "w": "城市",
+     "p": "chéng shì",
+     "en": "city",
+     "de": "die Stadt",
+     "pt": "a cidade"
+    },
+    {
+     "w": "安静",
+     "p": "ān jìng",
+     "en": "quiet; calm",
+     "de": "ruhig; still",
+     "pt": "tranquilo; silencioso"
+    },
+    {
+     "w": "超市",
+     "p": "chāo shì",
+     "en": "supermarket",
+     "de": "der Supermarkt",
+     "pt": "o supermercado"
+    },
+    {
+     "w": "饮料",
+     "p": "yǐn liào",
+     "en": "drink; beverage",
+     "de": "das Getränk",
+     "pt": "a bebida"
+    },
+    {
+     "w": "不用",
+     "p": "bú yòng",
+     "en": "don't have to; no need to",
+     "de": "nicht müssen; nicht nötig",
+     "pt": "não precisar"
+    }
+   ],
+   "grammar": "不用 + verb means 'don't have to / no need to': 不用上课 'don't have to go to class'. It is the opposite of 要 or 得 ('must'). Compare 不要上课, which sounds like 'don't go to class!'.",
+   "grammar_de": "不用 + Verb bedeutet „nicht müssen / nicht nötig“: 不用上课 „keinen Unterricht haben müssen“. Es ist das Gegenteil von 要 oder 得 („müssen“). Vergleiche 不要上课 – das klingt wie „Geh nicht zum Unterricht!“.",
+   "grammar_pt": "不用 + verbo significa “não precisar”: 不用上课 “não precisar ir à aula”. É o contrário de 要 ou 得 (“ter de”). Compare com 不要上课, que soa como “não vá à aula!”.",
+   "questions": [
+    "德国人怎么叫圣诞节和新年中间的几天？",
+    "这几天超市里为什么人很多？",
+    "小月这几天下午和晚上做什么？"
+   ],
+   "sources": []
+  }
+ ]
+}
