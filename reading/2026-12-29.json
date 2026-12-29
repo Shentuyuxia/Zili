@@ -1,0 +1,164 @@
+{
+ "date": "2026-12-29",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "zh",
+   "level": "HSK3",
+   "kind": "dialogue",
+   "section": "饮食",
+   "title": "新年的第一口小扁豆",
+   "title_en": "The first bite of the new year: lentils",
+   "title_de": "Der erste Bissen im neuen Jahr: Linsen",
+   "title_pt": "A primeira colherada do ano: lentilha",
+   "dek": "在巴西里约热内卢，小月第一次听说跨年夜要吃小扁豆。",
+   "paragraphs": [
+    "Lucas：小月，十二月三十一号晚上你有安排吗？来我家一起跨年吧！",
+    "小月：好啊，谢谢！你们跨年的时候吃什么？",
+    "Lucas：吃的东西很多，有烤肉、米饭、沙拉……不过最重要的是一盘小扁豆。",
+    "小月：小扁豆？为什么一定要吃小扁豆？",
+    "Lucas：我奶奶说，小扁豆的样子像一个个小钱币，吃了以后，新的一年会有好运气。很多家庭把它放在桌子上，等到十二点以后再吃第一口。",
+    "小月：真有意思！在中国北方，过春节的时候很多人家会包饺子。饺子的样子有点儿像古代的元宝。",
+    "Lucas：原来我们的想法差不多！对了，那天晚上你最好穿白色的衣服。",
+    "小月：为什么？我以为过年要穿红色。",
+    "Lucas：在巴西，大家习惯穿白色，希望新的一年平平安安。我们家离海边很近，十二点的时候，很多人还会在海边跳过七个小海浪。",
+    "小月：听起来比放鞭炮安静多了。我以前去过一次海边跨年，可是没跳过海浪。今年我也试试！",
+    "Lucas：好！不过别忘了，先吃完小扁豆，再去海边。"
+   ],
+   "paragraphs_en": [
+    "Lucas: Xiaoyue, do you have any plans for the evening of December 31st? Come to my place and see in the new year with us!",
+    "Xiaoyue: Sure, thank you! What do you eat when you see in the new year?",
+    "Lucas: Lots of things – barbecue, rice, salad… but the most important thing is a plate of lentils.",
+    "Xiaoyue: Lentils? Why do you have to eat lentils?",
+    "Lucas: My grandma says lentils look like lots of little coins, and if you eat them, you'll have good luck in the new year. Many families put them on the table and wait until after midnight to take the first bite.",
+    "Xiaoyue: How interesting! In northern China, many families make dumplings for the Spring Festival. Dumplings look a bit like the gold ingots of the old days.",
+    "Lucas: So we think in almost the same way! Oh, and that evening you'd better wear white clothes.",
+    "Xiaoyue: Why? I thought you wear red for the new year.",
+    "Lucas: In Brazil, people usually wear white and hope the new year will be safe and peaceful. We live very close to the beach, and at midnight lots of people also jump over seven small waves.",
+    "Xiaoyue: That sounds much quieter than setting off firecrackers. I once saw in the new year on a beach before, but I never jumped over waves. This year I'll give it a try!",
+    "Lucas: Great! But don't forget: finish your lentils first, then go to the beach."
+   ],
+   "paragraphs_de": [
+    "Lucas: Xiaoyue, hast du am Abend des 31. Dezember schon etwas vor? Komm doch zu uns und feier mit uns ins neue Jahr!",
+    "Xiaoyue: Gern, danke! Was esst ihr an Silvester?",
+    "Lucas: Ganz viel – Grillfleisch, Reis, Salat … aber das Wichtigste ist ein Teller Linsen.",
+    "Xiaoyue: Linsen? Warum müssen es unbedingt Linsen sein?",
+    "Lucas: Meine Oma sagt, Linsen sehen aus wie viele kleine Münzen, und wer sie isst, hat im neuen Jahr Glück. Viele Familien stellen sie auf den Tisch und warten bis nach Mitternacht, um den ersten Bissen zu essen.",
+    "Xiaoyue: Wie interessant! In Nordchina machen viele Familien zum Frühlingsfest Jiaozi. Die Teigtaschen sehen ein bisschen aus wie die Goldbarren aus alter Zeit.",
+    "Lucas: Wir denken also fast gleich! Ach ja, an dem Abend ziehst du am besten weiße Kleidung an.",
+    "Xiaoyue: Warum? Ich dachte, zum neuen Jahr trägt man Rot.",
+    "Lucas: In Brasilien trägt man normalerweise Weiß und wünscht sich ein friedliches neues Jahr. Wir wohnen ganz nah am Strand, und um Mitternacht springen viele Leute auch über sieben kleine Wellen.",
+    "Xiaoyue: Das klingt viel ruhiger als Böller. Ich habe schon einmal am Strand Silvester gefeiert, bin aber nie über Wellen gesprungen. Dieses Jahr probiere ich es auch!",
+    "Lucas: Super! Aber vergiss nicht: Erst die Linsen aufessen, dann an den Strand."
+   ],
+   "paragraphs_pt": [
+    "Lucas: Xiaoyue, você tem algum plano para a noite de 31 de dezembro? Vem passar a virada lá em casa com a gente!",
+    "Xiaoyue: Claro, obrigada! O que vocês comem na virada do ano?",
+    "Lucas: Muita coisa – churrasco, arroz, salada… mas o mais importante é um prato de lentilha.",
+    "Xiaoyue: Lentilha? Por que tem que comer lentilha?",
+    "Lucas: Minha avó diz que a lentilha parece um monte de moedinhas e que quem come tem sorte no ano novo. Muitas famílias deixam a lentilha na mesa e esperam até depois da meia-noite para comer a primeira colherada.",
+    "Xiaoyue: Que interessante! No norte da China, muitas famílias fazem jiaozi no Ano-Novo Chinês. O jiaozi parece um pouco os lingotes de ouro de antigamente.",
+    "Lucas: Então a gente pensa quase igual! Ah, e nessa noite é melhor você vestir roupa branca.",
+    "Xiaoyue: Por quê? Eu achava que no ano novo se usava vermelho.",
+    "Lucas: No Brasil, o pessoal costuma usar branco e deseja um ano novo de paz. A gente mora bem perto da praia, e à meia-noite muita gente também pula sete ondinhas.",
+    "Xiaoyue: Parece bem mais tranquilo do que soltar bombinhas. Já passei a virada na praia uma vez, mas nunca pulei ondas. Este ano eu também vou tentar!",
+    "Lucas: Combinado! Mas não esquece: primeiro termina a lentilha, depois vai para a praia."
+   ],
+   "glossary": [
+    {
+     "w": "跨年",
+     "p": "kuà nián",
+     "en": "to see in the new year (on New Year's Eve)",
+     "de": "ins neue Jahr feiern; Silvester feiern",
+     "pt": "passar a virada do ano"
+    },
+    {
+     "w": "安排",
+     "p": "ān pái",
+     "en": "plan; arrangement; to arrange",
+     "de": "der Plan; etwas vorhaben",
+     "pt": "o plano; o compromisso"
+    },
+    {
+     "w": "小扁豆",
+     "p": "xiǎo biǎn dòu",
+     "en": "lentil(s)",
+     "de": "die Linse",
+     "pt": "a lentilha"
+    },
+    {
+     "w": "钱币",
+     "p": "qián bì",
+     "en": "coin",
+     "de": "die Münze",
+     "pt": "a moeda"
+    },
+    {
+     "w": "运气",
+     "p": "yùn qi",
+     "en": "luck",
+     "de": "das Glück",
+     "pt": "a sorte"
+    },
+    {
+     "w": "包饺子",
+     "p": "bāo jiǎo zi",
+     "en": "to make (wrap) dumplings",
+     "de": "Jiaozi (Teigtaschen) machen",
+     "pt": "fazer jiaozi (pastéis cozidos chineses)"
+    },
+    {
+     "w": "元宝",
+     "p": "yuán bǎo",
+     "en": "gold or silver ingot (old Chinese money)",
+     "de": "der Gold- oder Silberbarren (altes chinesisches Geld)",
+     "pt": "o lingote de ouro ou prata (dinheiro chinês antigo)"
+    },
+    {
+     "w": "原来",
+     "p": "yuán lái",
+     "en": "so it turns out…; so…",
+     "de": "ach so; es stellt sich heraus",
+     "pt": "então…; pelo jeito…"
+    },
+    {
+     "w": "习惯",
+     "p": "xí guàn",
+     "en": "to be used to; habit",
+     "de": "gewohnt sein; die Gewohnheit",
+     "pt": "costumar; o costume"
+    },
+    {
+     "w": "平平安安",
+     "p": "píng píng ān ān",
+     "en": "safe and sound; peaceful",
+     "de": "friedlich; wohlbehalten",
+     "pt": "em paz; são e salvo"
+    },
+    {
+     "w": "海浪",
+     "p": "hǎi làng",
+     "en": "sea wave",
+     "de": "die Meereswelle",
+     "pt": "a onda do mar"
+    },
+    {
+     "w": "放鞭炮",
+     "p": "fàng biān pào",
+     "en": "to set off firecrackers",
+     "de": "Böller zünden",
+     "pt": "soltar bombinhas"
+    }
+   ],
+   "grammar": "A 比 B + adjective + 多了 means 'A is much more … than B': 比放鞭炮安静多了 'much quieter than setting off firecrackers'. Put 多了 after the adjective; never put 很 or 非常 in front of it in a 比 sentence.",
+   "grammar_de": "A 比 B + Adjektiv + 多了 bedeutet „A ist viel … als B“: 比放鞭炮安静多了 „viel ruhiger als Böller“. 多了 steht nach dem Adjektiv; in einem 比-Satz steht kein 很 oder 非常 vor dem Adjektiv.",
+   "grammar_pt": "A 比 B + adjetivo + 多了 quer dizer 'A é muito mais … do que B': 比放鞭炮安静多了 'bem mais tranquilo do que soltar bombinhas'. O 多了 vem depois do adjetivo; numa frase com 比 não se coloca 很 nem 非常 antes do adjetivo.",
+   "questions": [
+    "在Lucas家，跨年的时候最重要的菜是什么？",
+    "Lucas的奶奶为什么说要吃小扁豆？",
+    "在巴西，跨年的晚上大家习惯穿什么颜色的衣服？"
+   ],
+   "sources": []
+  }
+ ]
+}

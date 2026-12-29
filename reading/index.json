@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-28T03:38:21Z",
+ "updated": "2026-12-29T03:38:35Z",
  "days": [
+  {
+   "date": "2026-12-29",
+   "items": [
+    {
+     "i": 0,
+     "lang": "zh",
+     "title": "新年的第一口小扁豆",
+     "kind": "dialogue",
+     "level": "HSK3"
+    }
+   ]
+  },
   {
    "date": "2026-12-28",
    "items": [
