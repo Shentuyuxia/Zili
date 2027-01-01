@@ -1,0 +1,123 @@
+{
+ "date": "2027-01-01",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "zh",
+   "level": "HSK1",
+   "kind": "dialogue",
+   "section": "休闲",
+   "title": "一月的海边",
+   "title_en": "The beach in January",
+   "title_de": "Der Strand im Januar",
+   "title_pt": "A praia em janeiro",
+   "paragraphs": [
+    "Lucas：小月，新年好！",
+    "小月：新年好！今天太热了！",
+    "Lucas：对，一月是巴西的夏天。我们去海边，好吗？",
+    "小月：好！海边人多吗？",
+    "Lucas：很多。大家都在海边喝水、吃水果、看书。",
+    "小月：我想喝椰子水！",
+    "Lucas：我也想喝。我们买两个。",
+    "小月：我家在北京，现在很冷。这里的一月太好了！"
+   ],
+   "paragraphs_en": [
+    "Lucas: Xiaoyue, happy New Year!",
+    "Xiaoyue: Happy New Year! It's so hot today!",
+    "Lucas: Yes, January is summer in Brazil. Let's go to the beach, OK?",
+    "Xiaoyue: OK! Are there many people at the beach?",
+    "Lucas: Lots. Everyone is at the beach drinking water, eating fruit and reading.",
+    "Xiaoyue: I want to drink coconut water!",
+    "Lucas: I want some too. Let's buy two.",
+    "Xiaoyue: My home is in Beijing, and it's very cold there now. January here is just great!"
+   ],
+   "paragraphs_de": [
+    "Lucas: Xiaoyue, frohes neues Jahr!",
+    "Xiaoyue: Frohes neues Jahr! Heute ist es so heiß!",
+    "Lucas: Ja, im Januar ist in Brasilien Sommer. Gehen wir an den Strand, okay?",
+    "Xiaoyue: Gut! Sind viele Leute am Strand?",
+    "Lucas: Sehr viele. Alle sind am Strand, trinken Wasser, essen Obst und lesen.",
+    "Xiaoyue: Ich möchte Kokoswasser trinken!",
+    "Lucas: Ich auch. Wir kaufen zwei.",
+    "Xiaoyue: Ich wohne in Peking, und dort ist es jetzt sehr kalt. Der Januar hier ist einfach toll!"
+   ],
+   "paragraphs_pt": [
+    "Lucas: Xiaoyue, feliz Ano-Novo!",
+    "Xiaoyue: Feliz Ano-Novo! Hoje está quente demais!",
+    "Lucas: É, janeiro é verão no Brasil. Vamos à praia?",
+    "Xiaoyue: Vamos! Tem muita gente na praia?",
+    "Lucas: Muita. Todo mundo fica na praia bebendo água, comendo fruta e lendo.",
+    "Xiaoyue: Eu quero tomar água de coco!",
+    "Lucas: Eu também quero. Vamos comprar dois.",
+    "Xiaoyue: Minha casa é em Pequim, e lá agora está muito frio. O janeiro daqui é ótimo!"
+   ],
+   "glossary": [
+    {
+     "w": "新年",
+     "p": "xīn nián",
+     "en": "New Year",
+     "de": "das neue Jahr; Neujahr",
+     "pt": "o Ano-Novo"
+    },
+    {
+     "w": "热",
+     "p": "rè",
+     "en": "hot",
+     "de": "heiß",
+     "pt": "quente"
+    },
+    {
+     "w": "巴西",
+     "p": "bā xī",
+     "en": "Brazil",
+     "de": "Brasilien",
+     "pt": "o Brasil"
+    },
+    {
+     "w": "夏天",
+     "p": "xià tiān",
+     "en": "summer",
+     "de": "der Sommer",
+     "pt": "o verão"
+    },
+    {
+     "w": "海边",
+     "p": "hǎi biān",
+     "en": "seaside; beach",
+     "de": "der Strand; das Meeresufer",
+     "pt": "a praia; a beira-mar"
+    },
+    {
+     "w": "水果",
+     "p": "shuǐ guǒ",
+     "en": "fruit",
+     "de": "das Obst",
+     "pt": "a fruta"
+    },
+    {
+     "w": "椰子水",
+     "p": "yē zi shuǐ",
+     "en": "coconut water",
+     "de": "das Kokoswasser",
+     "pt": "a água de coco"
+    },
+    {
+     "w": "冷",
+     "p": "lěng",
+     "en": "cold",
+     "de": "kalt",
+     "pt": "frio"
+    }
+   ],
+   "grammar": "太 + adjective + 了 means 'so … / too …' and shows strong feeling: 今天太热了！'It's so hot today!' 这里的一月太好了！'January here is just great!' Don't forget the 了 at the end.",
+   "grammar_de": "太 + Adjektiv + 了 bedeutet „so … / zu …“ und drückt ein starkes Gefühl aus: 今天太热了！„Heute ist es so heiß!“ 这里的一月太好了！„Der Januar hier ist einfach toll!“ Das 了 am Ende nicht vergessen.",
+   "grammar_pt": "太 + adjetivo + 了 significa 'tão … / … demais' e mostra um sentimento forte: 今天太热了！'Hoje está quente demais!' 这里的一月太好了！'O janeiro daqui é ótimo!' Não esqueça o 了 no final.",
+   "questions": [
+    "一月的巴西是什么天气？",
+    "大家在海边做什么？",
+    "小月的家在哪儿？"
+   ],
+   "sources": []
+  }
+ ]
+}
