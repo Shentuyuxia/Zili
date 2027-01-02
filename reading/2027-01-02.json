@@ -1,0 +1,107 @@
+{
+ "date": "2027-01-02",
+ "createdBy": "claude",
+ "items": [
+  {
+   "lang": "zh",
+   "level": "HSK2",
+   "kind": "story",
+   "section": "文化与节日",
+   "title": "第一次去朋友家",
+   "title_en": "The first visit to a friend's home",
+   "title_de": "Zum ersten Mal bei einer Freundin zu Hause",
+   "title_pt": "A primeira visita à casa de uma amiga",
+   "paragraphs": [
+    "今天是星期六，马克第一次去朋友小月家。小月家在杭州。马克买了一些水果，因为他听说去朋友家的时候，最好带一点东西。",
+    "到了小月家，马克拿出水果，用两只手给了小月的奶奶。奶奶笑着说：“你太客气了！快进来坐。”",
+    "吃饭的时候，奶奶一直给马克夹菜。马克的碗里有鱼、有肉，还有很多青菜。他已经吃饱了，但是奶奶还说：“多吃点！”",
+    "小月告诉马克：“在中国，给客人夹菜是热情。你吃饱了，就说‘我吃饱了，太好吃了！’”马克说：“奶奶，我吃饱了，太好吃了！”奶奶听了，笑得很开心。"
+   ],
+   "paragraphs_en": [
+    "Today is Saturday, and Mark is visiting his friend Xiaoyue's home for the first time. Xiaoyue's family lives in Hangzhou. Mark bought some fruit, because he had heard that when you visit a friend's home, it's best to bring a little something.",
+    "When he arrived at Xiaoyue's home, Mark handed the fruit to Xiaoyue's grandma with both hands. Grandma smiled and said, “You're too kind! Come in and sit down.”",
+    "During the meal, Grandma kept putting food into Mark's bowl. In his bowl there was fish, there was meat, and there were lots of greens. He was already full, but Grandma still said, “Eat a bit more!”",
+    "Xiaoyue told Mark, “In China, putting food in a guest's bowl is a way of being warm and welcoming. When you're full, just say, ‘I'm full, it was delicious!’” Mark said, “Grandma, I'm full, it was delicious!” When Grandma heard that, she laughed happily."
+   ],
+   "paragraphs_de": [
+    "Heute ist Samstag, und Mark besucht zum ersten Mal seine Freundin Xiaoyue zu Hause. Xiaoyues Familie wohnt in Hangzhou. Mark hat etwas Obst gekauft, denn er hat gehört, dass man am besten eine Kleinigkeit mitbringt, wenn man Freunde zu Hause besucht.",
+    "Bei Xiaoyue angekommen, gibt Mark das Obst mit beiden Händen an Xiaoyues Oma. Die Oma lächelt und sagt: „Das wäre doch nicht nötig gewesen! Komm schnell rein und setz dich.“",
+    "Beim Essen legt die Oma Mark immer wieder Essen in die Schüssel. In seiner Schüssel sind Fisch, Fleisch und auch viel grünes Gemüse. Er ist schon satt, aber die Oma sagt noch: „Iss noch ein bisschen!“",
+    "Xiaoyue sagt zu Mark: „In China zeigt man Gastfreundschaft, wenn man dem Gast Essen in die Schüssel legt. Wenn du satt bist, sag einfach: ‚Ich bin satt, es war sehr lecker!‘“ Mark sagt: „Oma, ich bin satt, es war sehr lecker!“ Als die Oma das hört, lacht sie fröhlich."
+   ],
+   "paragraphs_pt": [
+    "Hoje é sábado, e o Mark vai pela primeira vez à casa da sua amiga Xiaoyue. A família da Xiaoyue mora em Hangzhou. O Mark comprou algumas frutas, porque ouviu dizer que, quando a gente visita a casa de um amigo, é bom levar alguma coisinha.",
+    "Chegando à casa da Xiaoyue, o Mark entregou as frutas à avó dela com as duas mãos. A avó sorriu e disse: “Não precisava! Entre e sente-se.”",
+    "Durante a refeição, a avó ficava pondo comida na tigela do Mark. Na tigela dele tinha peixe, carne e também muita verdura. Ele já estava satisfeito, mas a avó ainda dizia: “Coma mais um pouco!”",
+    "A Xiaoyue disse ao Mark: “Na China, pôr comida na tigela do convidado é um jeito de ser caloroso. Quando você estiver satisfeito, é só dizer: ‘Estou satisfeito, estava uma delícia!’” O Mark disse: “Vovó, estou satisfeito, estava uma delícia!” Ao ouvir isso, a avó riu toda contente."
+   ],
+   "glossary": [
+    {
+     "w": "最好",
+     "p": "zuì hǎo",
+     "en": "had better; it's best to",
+     "de": "am besten",
+     "pt": "o melhor é; é bom"
+    },
+    {
+     "w": "客气",
+     "p": "kè qi",
+     "en": "polite; to stand on ceremony",
+     "de": "höflich; förmlich",
+     "pt": "educado; fazer cerimônia"
+    },
+    {
+     "w": "夹菜",
+     "p": "jiā cài",
+     "en": "to pick up food with chopsticks (for someone)",
+     "de": "mit Stäbchen Essen nehmen (für jemanden)",
+     "pt": "pegar comida com os hashis (para alguém)"
+    },
+    {
+     "w": "碗",
+     "p": "wǎn",
+     "en": "bowl",
+     "de": "die Schüssel",
+     "pt": "a tigela"
+    },
+    {
+     "w": "青菜",
+     "p": "qīng cài",
+     "en": "green vegetables; greens",
+     "de": "das grüne Gemüse",
+     "pt": "a verdura"
+    },
+    {
+     "w": "饱",
+     "p": "bǎo",
+     "en": "full (after eating)",
+     "de": "satt",
+     "pt": "satisfeito (de comida)"
+    },
+    {
+     "w": "客人",
+     "p": "kè rén",
+     "en": "guest",
+     "de": "der Gast",
+     "pt": "o convidado"
+    },
+    {
+     "w": "热情",
+     "p": "rè qíng",
+     "en": "warm; welcoming; enthusiastic",
+     "de": "herzlich; gastfreundlich",
+     "pt": "caloroso; acolhedor"
+    }
+   ],
+   "grammar": "一直 + verb means 'to keep doing something, again and again or without stopping': 奶奶一直给马克夹菜 'Grandma kept putting food in Mark's bowl'.",
+   "grammar_de": "一直 + Verb bedeutet 'etwas immer wieder oder ununterbrochen tun': 奶奶一直给马克夹菜 'Die Oma legt Mark immer wieder Essen in die Schüssel'.",
+   "grammar_pt": "一直 + verbo significa 'ficar fazendo algo, sem parar ou de novo e de novo': 奶奶一直给马克夹菜 'A avó ficava pondo comida na tigela do Mark'.",
+   "questions": [
+    "马克带了什么去小月家？",
+    "吃饭的时候，奶奶一直做什么？",
+    "马克吃饱了以后，说了什么？"
+   ],
+   "sources": []
+  }
+ ]
+}
